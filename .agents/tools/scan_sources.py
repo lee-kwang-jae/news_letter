@@ -7,6 +7,7 @@ calendar_sources.json 의 사이트 목록을 읽어 각 목록 첫 페이지의
   python -I .agents/tools/scan_sources.py --all        # 새 글 여부와 관계없이 전부
   python -I .agents/tools/scan_sources.py --mark       # 지금 보이는 글을 '검토함'으로 기록
   python -I .agents/tools/scan_sources.py --source hnart-shows   # 한 출처만
+  python -I .agents/tools/scan_sources.py --weekly     # 주 1회 출처(하남시립도서관 12곳)만. 옵션 없이 돌리면 주 1회 출처는 건너뛴다
 
 검토 기록은 sources_seen.json 에 출처별 글 번호로 남기고, 목록에서 내려간 글은 기록에서도 지운다 (누적하지 않음).
 한 출처가 열리지 않아도 나머지는 계속 읽고, 마지막에 실패한 출처를 알려 준다.
@@ -161,6 +162,8 @@ def main():
     failed, total_new = [], 0
     for src in sources:
         if only and src["id"] != only:
+            continue
+        if not only and (src.get("schedule") == "weekly") != ("--weekly" in args):
             continue
         try:
             items = PARSERS[src["parser"]](src)
