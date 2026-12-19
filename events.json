@@ -1001,6 +1001,24 @@
       "issue": "90호"
     },
     {
+      "id": "lkj-1221-mega-growth-jeonbuk",
+      "category": "행사",
+      "title": "이광재 의원, 메가 성장 특위 전북분과 발대식 강연",
+      "label": "의원 강연(전북분과)",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "issue": "이광재 의원실"
+    },
+    {
+      "id": "lkj-1221-modu-jaejeong-opening",
+      "category": "행사",
+      "title": "이광재 의원, 모두의 재정 개통 기념식 참석",
+      "label": "모두의 재정 개통식",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "issue": "이광재 의원실"
+    },
+    {
       "id": "lib-englib-jan-signup",
       "category": "접수일정",
       "title": "어린이영어도서관 1월 독서문화프로그램 신청 (몸으로 놀며 배우는 영어 · 생활영어 극장, 추첨)",

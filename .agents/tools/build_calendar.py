@@ -18,6 +18,7 @@ import datetime
 import html as html_mod
 import json
 import os
+import re
 import sys
 from urllib.parse import urlsplit
 
@@ -90,6 +91,8 @@ def main():
     if i < 0 or j < 0:
         sys.exit("index.html 에 EVENTS-DATA 표시가 없습니다 (행사일정 달력 섹션이 빠졌는지 확인).")
     html = html[:i] + block + html[j + len(END):]
+    # 오늘의 행사 칸의 발행일(기준일) 갱신 (2026-12-19)
+    html = re.sub(r'(id="ev-today" data-date=")[^"]*"', rf'\g<1>{base.isoformat()}"', html)
 
     if not check_only:
         with open(INDEX, "w", encoding="utf-8", newline="") as f:
