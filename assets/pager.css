@@ -6,10 +6,6 @@
 .pager .pg.off{color:#a0aec0;background:#f7fafc}
 .pager .pg-dots{color:#718096;padding:0 2px}
 .pager .pg-info{margin-top:10px;font-size:.85rem;color:#718096}
-.pager details{margin-top:14px;text-align:left;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:10px 14px}
-.pager summary{cursor:pointer;font-weight:700;color:#2d3748}
-.pager .pg-month{margin:10px 0 4px;font-size:.85rem;color:#718096;font-weight:700}
-.pager .pg-list a{display:inline-flex;height:32px;min-width:0;margin:3px 4px 3px 0;font-size:.85rem;padding:0 10px}
 @media(max-width:600px){.pager a,.pager span.pg{min-width:34px;height:36px;padding:0 8px}}
 /* 1분 음성 */
 #voice-box{margin:0 0 20px}
