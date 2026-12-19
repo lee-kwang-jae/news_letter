@@ -10,32 +10,21 @@
 | 항목 | 내용 |
 |---|---|
 | 이름 | **우리동네 하남소식** (메타 제목: `매일전하는 이광재의원의 우리동네 하남소식`, 줄여서 '우하소') |
-| 주소 | https://lee-kwang-jae.github.io/news_letter/ (GitHub Pages, 3주소 순환 — 0-1) |
-| 파일 | `index.html` **한 파일**에 그날 호만 덮어쓴다. 날짜별 사본·아카이브를 만들지 않는다. |
-| **매일 발행·전날 삭제** | 새 호를 만들면 **어제 호는 내용·사진·영상·썸네일까지 모두 지운다** (사용자 재확인 2026-11-10). 남기는 것은 고정 자산(`kjicon.png`·`top01.png`·`top.png`·`hanamnow.png`)과 **하남 행사일정 달력(`events.json`)뿐** — 달력만 한 달치를 누적한다. |
+| 주소 | **대표 주소 1개: https://lee-kwang-jae.github.io/news_letter/** (GitHub Pages). 옛 주소 `news_letter_02`·`news_letter_03`은 대표 주소로 자동 이동하는 한 줄 페이지만 남아 있다 (2026-12-19 통합). |
+| 구조 | 루트 `index.html` = **최신 호**(링크 미리보기용). 지난 호는 `issues/YYYY-MM-DD/`(본문+images)에 **무기한 누적**, 목록은 `issues.json`(최신순), 공통 자산은 `assets/` 1벌. 하단에 페이지 번호·이전 호/다음 호·날짜별 목록(`assets/pager.js`). 발행하지 않는 날은 최신 호가 그대로 첫 페이지. |
+| **누적 보관** | 지난 호는 지우지 않는다. 단 **사이트(issues+assets)가 1GB의 80%(약 820MB)를 넘으면 가장 오래된 호부터 자동 삭제**(최신 호 제외, `publish_issue.py`가 처리). **mp4·mp3는 저장소에 절대 보관하지 않는다**(쇼츠는 포스터 이미지+유튜브 링크). |
 | 발행 | 평일 발행. 호수는 전 호 +1 (예: 75호 11.9 → 76호 11.10) |
-| 배포 | 사용자가 채팅에 **`/git push`** 라고 쓸 때만 커밋·푸시. 그 전에는 로컬 저장까지만. 커밋 메시지: `NN호 뉴스레터 발행 (YYYY-MM-DD)` (호 발행이 아닌 수정만 올릴 때는 바뀐 내용을 적는다) |
+| 배포 | 사용자가 **`발행해 줘` / `뉴스레터 발행해 줘` / `/git push`** 중 무엇을 말해도 같은 뜻 = 발행 도구 실행 → 커밋 → push (2026-12-19 사용자 확정). 그 전에는 로컬 작업폴더(`scratch/work`)까지만. 커밋 메시지: `NN호 뉴스레터 발행 (YYYY-MM-DD)` |
 | **이모티콘** | **장소 표시 `📍`만 쓰고 나머지 이모티콘은 쓰지 않는다** (2026-11-18 사용자 요청). 목차·섹션 제목·카드 배지·출처·맘카페 번호(`1.` `2.` `3.`)·주민 포인트/반응·공공기관 항목(일시/대상/신청/문의)·달력 문구 모두 글자로만. 화살표 `→`와 달력 넘김 `◀ ▶`는 기호라서 그대로 둔다. |
 | 폴더 | 이 폴더는 하남소식 전용. 다른 프로젝트 파일 금지. `dashboard/`, `vercel.json`은 건드리지 않는다. (옛 `skill.md/` 초기 자료 폴더는 2026-11-10 삭제) |
 
-## 0-1. 3주소 순환 (2026-11-15 사용자 결정)
+## 0-1. 단일 주소 + 지난 호 누적 (2026-12-19 사용자 결정, 3주소 순환 폐기)
 
-- 고객이 **최근 3일치 뉴스레터가 링크에 살아 있기**를 원해 주소 3개를 돌려 쓴다. 새 호는 **가장 오래된 주소에 덮어쓴다.** 나머지 두 주소의 기사는 건드리지 않는다.
-  | 순서 | 로컬 폴더 (`D:\github
-ewsletter\`) | 주소 |
-  |---|---|---|
-  | 1 | `newsletter` | https://lee-kwang-jae.github.io/news_letter/ |
-  | 2 | `news_letter_02` | https://lee-kwang-jae.github.io/news_letter_02/ |
-  | 3 | `news_letter_03` | https://lee-kwang-jae.github.io/news_letter_03/ |
-- 어느 주소에 몇 일자 호가 있는지는 `D:\github
-ewsletter
-otation.json`에 적는다.
-- **우하소 달력의 원본은 언제나 `newsletter`(news_letter) 폴더의 `events.json`이다.** 자동 수집(4장)은 이 폴더에서만 한다. 사용자가 보내 주는 수동 일정도 언제든 여기에 넣는다.
-- **새 호의 달력은 하루 전날 호(바로 전 주소)의 데이터를 가져온다.** 그 위에 `newsletter`에만 쌓인 자동 수집분을 더해 누적이 끊기지 않게 한다:
-  `python -I .agents/tools/carry_calendar.py ../<전날 폴더>` → `python -I .agents/tools/build_calendar.py 발행일`
-  (같은 일정은 전날 것을 쓰고, newsletter에만 있는 일정을 더한다. newsletter 자신이 새 호일 때도 같은 명령으로 전날 폴더와 합친다.)
-- 이전 주소에서 가져오는 것은 **달력뿐**이고, 기사·사진은 사용자가 준 내용으로 새로 쓴다.
-- 카카오톡 인사말 링크는 **그날 올린 주소**로 쓴다. 각 주소는 자기 저장소에 `/git push` 한다.
+- 주소는 `news_letter` 하나. 새 호는 `issues/날짜/`에 쌓고 루트가 최신 호를 보여 준다.
+- **링크 미리보기 캐시:** 인사말·공유 링크는 `https://lee-kwang-jae.github.io/news_letter/?호수`(루트 og:url과 같게). 호별 썸네일 파일명(`thumbnail-MMDD.jpg`)이 날짜마다 달라 새 사진이 뜬다. 지난 호 페이지는 `issues/날짜/`가 og:url.
+- 달력 원본은 루트 `events.json` 하나. 자동 수집(4장, 3일마다)은 그대로. 호별 달력은 발행 시점 사본이 `issues/날짜/events.json`·본문에 남는다.
+- `rotation.json`, `carry_calendar.py`, 02/03 폴더 순환은 쓰지 않는다(옛 폴더는 이동 페이지 전용).
+- **1분 음성(AI 읽어 주기):** 화면 코드(`assets/voice.js`, 루트에만 삽입)는 준비되어 있다. `audio.json`(`{"date":"발행일","url":"MP3 주소"}`)이 없거나 날짜가 한국시간 오늘과 다르면 버튼은 숨는다. 재생 버튼을 눌러야 MP3를 요청(자동재생·사전 다운로드 없음). MP3는 저장소에 넣지 않으며, **외부 무료 저장소(Cloudflare R2 등, 가입 필요) 연결은 사용자 승인 대기 중** — 연결 전까지 음성 단계는 건너뛰고 본문만 발행한다. 생성은 edge-tts(무료, 최신 버전 필요, 실패 시 건너뜀), 모노 48kbps.
 
 ---
 
@@ -65,13 +54,13 @@ otation.json`에 적는다.
 
 1. **링크 받기** — 사용자가 `현장일지 / 이광재TV / 언론보도 / 하남지역주요뉴스 / 공공기관소식지`(가끔 `공약이행`·`정책반영`) 제목 아래 링크를 붙여 준다. 맘카페는 링크가 없으면 직접 수집한다.
 2. **내용 읽기** — curl로 원문을 받고, 포스터에만 정보가 있으면 이미지를 내려받아 직접 읽는다. 사실만 쓰고 지어내지 않는다.
-3. **전 호 정리** — `images/`의 전 호 기사 사진·썸네일·쇼츠 영상/포스터를 지운다. 남기는 것: `kjicon.png`, `top01.png`, `top.png`, `hanamnow.png`.
+3. **작업폴더 만들기** — `python -I .agents/tools/publish_issue.py --start scratch/work` (전 호 양식 + 공통 자산 복사). 전 호 사진은 지우지 않는다(`issues/`에 보관됨).
 4. **이미지 저장** — `images/MMDDnn.jpg` (예: 111001, 111002…), 가로 최대 1200px. 사진을 쓰는 곳은 현장일지·공약이행·공공기관 포스터뿐이다 (**언론보도·하남 지역 주요 뉴스는 사진 없음**). 공유 썸네일 `images/thumbnail-MMDD.jpg` 1200×630 — **현장일지 내용이 있으면 현장일지 사진을, 현장일지가 비어 있으면 이광재TV 화면(쇼츠 포스터)을 잘라서** 만든다 (2026-12-04 사용자 지정).
 5. **본문 교체** — 섹션 1~4 카드만 바꾼다. 섹션 5(달력)와 스크립트·CSS는 그대로 둔다.
-6. **머리 정보 갱신** — 배너 아래 `NN호 | YYYY년 M월 D일 발행`, `top01.png?v=MMDD`, og/twitter 이미지 `thumbnail-MMDD.jpg?v=YYYYMMDD01` (5곳 모두). **`og:url`은 `그날 주소/?NN`(NN=호수, 예: `.../news_letter_02/?83`)로 바꾼다** — 텔레그램·카카오톡은 같은 주소의 미리보기를 캐시해서, 3주소 순환으로 주소를 다시 쓰면 지난 호 사진이 나온다 (2026-11-19 사용자 요청).
+6. **머리 정보 갱신** — 배너 아래 `NN호 | YYYY년 M월 D일 발행`, `top01.png?v=MMDD`, og/twitter 이미지 `thumbnail-MMDD.jpg?v=YYYYMMDD01` (5곳 모두). **`og:url`·썸네일 절대주소·이미지 경로는 `publish_issue.py`가 자동 처리**(공유 링크는 `.../news_letter/?NN`). 호마다 썸네일 파일명이 달라 미리보기 캐시 문제 없음.
 7. **달력 반영** — 새 호의 공공기관 소식지·사용자가 보낸 행사를 `events.json`에 추가 → `python -I .agents/tools/build_calendar.py YYYY-MM-DD`(발행일). 다른 날짜로 시험할 때는 **반드시 `--check`** 를 붙인다(안 붙이면 그 날짜 기준으로 신청 마감 교육이 실제로 지워짐).
 8. **확인** — 미리보기(`.claude/launch.json`의 `newsletter`, 포트 8765)로 이미지 깨짐·콘솔 오류·휴대폰 폭(375px) 가로 스크롤 없음 확인.
-9. **보고 후 대기** — `/git push`를 기다린다.
+9. **발행** — `python -I .agents/tools/publish_issue.py scratch/work`(이미지 최적화·issues/ 저장·issues.json·루트 갱신·80% 용량 정리) → 확인 → 커밋·push(사용자가 `발행해 줘` 또는 `/git push` 하면). 실패한 단계(음성 등)는 건너뛰고 본문은 정상 발행, 결과·오류를 보고한다.
 10. **카카오톡 인사말로 마무리** — 신문이 완성되면 매번 그 호 내용으로 카카오톡 인사말을 써서 끝낸다 (2026-11-11 사용자 요청). **카카오톡 전송용이라 전체 300자 이내**(공백·줄바꿈 포함). 양식:
     ```
     [우리동네 하남소식 NN호 | M월 D일]   ← 맨 윗줄, 호수·발행일 필수 (2026-11-12 사용자 요청)
@@ -262,6 +251,7 @@ otation.json`에 적는다.
 | `.agents/rules/youtube_embedding_rule.md` | 유튜브 쇼츠 처리 |
 | `.agents/rules/git_deployment_rule.md` | 배포 규칙 |
 | `.agents/tools/build_calendar.py` | 달력 데이터 반영 |
-| `.agents/tools/carry_calendar.py` | 새 호 달력 승계 (전날 주소 + newsletter 자동 수집분) |
+| `.agents/tools/publish_issue.py` | 새 호 발행(작업폴더→issues/·루트·issues.json·용량 정리) |
+| `issues/` · `issues.json` · `assets/` | 지난 호 보관 · 호 목록 · 공통 자산·페이저·음성 스크립트 |
 | `.agents/tools/scan_sources.py`, `calendar_sources.json`, `sources_seen.json` | 자동 수집 |
 | `.claude/launch.json` | 미리보기 서버 (`newsletter`, 8765) |
