@@ -1005,6 +1005,15 @@ a[style*="font-weight: bold"],.ev-item a{display:inline-flex!important;align-ite
 .toc h3{margin:0 0 4px!important}
 .toc ol{gap:0 12px!important}
 .toc ol li{background:transparent!important;border:none!important;padding:0!important;font-size:14px!important}
+/* 지난 날(발행일 이전)은 날짜만: 칸 높이를 줄여 달력이 짧아짐. 눌러서 그날 행사를 보는 기능은 그대로 */
+.dc-cell.past { min-height: 30px !important; padding-bottom: 2px !important; }
+.dc-cell.past .dc-num { color: #8a94a6 !important; font-weight: 500 !important; }
+.dc-cell.past:nth-child(7n+1) .dc-num, .dc-cell.past:nth-child(7n) .dc-num { color: #8a94a6 !important; }
+/* 달력 아래 행사 목록: 행사 사이 간격 줄이기 (2026-12-21). 링크 터치 높이 44px 규칙이 목록에서는 큰 빈칸을 만들어서 해제 */
+#event-calendar .ev-item { padding: 6px 0 !important; line-height: 1.45 !important; margin: 0 !important; }
+#event-calendar .ev-item a { min-height: 0 !important; display: inline !important; line-height: 1.45 !important; }
+#event-calendar .ev-item br { display: none; }
+#event-calendar .ev-item a::before { content: " "; }
 </style>
 <link rel="stylesheet" href="../../assets/pager.css">
 <meta name="newsletter-root" content="../../">
@@ -1184,7 +1193,7 @@ a[style*="font-weight: bold"],.ev-item a{display:inline-flex!important;align-ite
 <div id="mom-cafe">
 <div class="section-title pink">하남 맘카페 HOT 이슈</div>
 
-<p style="color:#4a4a4a; font-size:0.93rem; margin-bottom:18px;">이번 주 하남 지역 맘카페(미사맘스클럽)에서 많이 오르내린 HOT 이슈 TOP 3입니다.</p>
+<p style="color:#4a4a4a; font-size:0.93rem; margin-bottom:18px;">이번 주 하남 지역 맘카페에서 많이 오르내린 <b style="color:#d6336c; font-weight:300;">HOT</b> 이슈 <b style="color:#d6336c; font-weight:300;">TOP 3</b> 입니다.</p>
 
 <div class="mom-issue-card">
 <h4>1. [육아] "눈앞에 다가온 긴긴 겨울방학"… 맞벌이 학부모의 방학 돌봄 고민</h4>
@@ -1695,7 +1704,8 @@ function playYoutubeInline(videoId, element) {
     var first=new Date(cur.getFullYear(),cur.getMonth(),1), last=new Date(cur.getFullYear(),cur.getMonth()+1,0), ws=add(first,-first.getDay());
     for(var day=ws; day<=add(last,6-last.getDay()); day=add(day,1)){
       var inM=day.getMonth()===cur.getMonth(), c=document.createElement('div');
-      c.className='dc-cell'+(inM?'':' other')+(+day===+issue?' issue':'')+(+day===+sel?' sel':'');
+      var past=(+day<+issue)&&(+day!==+sel);
+      c.className='dc-cell'+(inM?'':' other')+(+day===+issue?' issue':'')+(+day===+sel?' sel':'')+(past?' past':'');
       var n=document.createElement('div'); n.className='dc-num'; var sp=document.createElement('span'); sp.textContent=day.getDate(); n.appendChild(sp); c.appendChild(n);
       if(inM){
         var dots=document.createElement('div'); dots.className='dc-dots';
@@ -1708,7 +1718,8 @@ function playYoutubeInline(videoId, element) {
             dots.appendChild(ch);
           });
         } else {
-          dayList(day).forEach(function(x){var i=document.createElement('i'); i.style.background=colorOf(x,day); dots.appendChild(i);});
+          // 발행일 이전(지난 날)은 날짜만 보여 주고 행사 표시는 생략 — 달력이 짧아짐 (2026-12-21)
+          if(!past) dayList(day).forEach(function(x){var i=document.createElement('i'); i.style.background=colorOf(x,day); dots.appendChild(i);});
         }
         c.appendChild(dots);
         (function(dd){c.onclick=function(){var top=this.getBoundingClientRect().top; sel=dd; render(); var nc=document.querySelector('.dc-cell.sel'); if(nc) window.scrollBy({top:nc.getBoundingClientRect().top-top,left:0,behavior:'instant'});};})(new Date(day));
