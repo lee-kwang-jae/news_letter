@@ -49,6 +49,15 @@ def rewrite(html, date, no, root):
     return html.replace('<a href="index.html"', f'<a href="{up or "./"}"')
 
 
+def drop_player(html):
+    """이광재TV 쇼츠: 당일(루트 최신 호)은 페이지 안 재생(iframe), 지난 호 사본(issues/)은 포스터+유튜브 링크로 바꾼다."""
+    def rep(m):
+        vid, poster = m.group(1), m.group(2)
+        return (f'<a href="https://youtube.com/shorts/{vid}" target="_blank" rel="noopener" style="display:block;width:100%;height:100%">'
+                f'<img src="images/{poster}" alt="이광재TV 쇼츠" style="width:100%;height:100%;object-fit:cover;border-radius:16px"></a>')
+    return re.sub(r'<!-- YT-PLAY:START --><iframe src="https://www\.youtube\.com/embed/([\w-]+)[^"]*"[^>]*?data-poster="([^"]+)"[^>]*></iframe><!-- YT-PLAY:END -->', rep, html)
+
+
 def drop_video(html):
     m = re.search(r'<video id="video-([\w-]+)" poster="images/([^"]+)".*?</video>', html, re.S)
     if not m:
@@ -108,7 +117,8 @@ def main():
     m = re.search(r"(\d+)호 \| (\d+)년 (\d+)월 (\d+)일", raw)
     no, y, mo, d = map(int, m.groups())
     date = f"{y:04d}-{mo:02d}-{d:02d}"
-    raw = drop_video(raw)
+    raw = drop_video(raw)          # mp4 는 보관하지 않음
+    arch = drop_player(raw)        # issues/ 사본은 포스터+유튜브 링크 (루트 최신 호만 페이지 안 재생)
     dst = ROOT / "issues" / date
     if dst.exists():
         shutil.rmtree(dst)
@@ -121,7 +131,7 @@ def main():
             continue
         else:
             optimize(f, dst / "images" / f.name)
-    (dst / "index.html").write_text(inject(rewrite(raw, date, no, False), "../../", False), encoding="utf-8")
+    (dst / "index.html").write_text(inject(rewrite(arch, date, no, False), "../../", False), encoding="utf-8")
     shutil.copy2(ROOT / "events.json", dst / "events.json")
     idx = ROOT / "issues.json"
     issues = [i for i in json.loads(idx.read_text(encoding="utf-8")) if i["date"] != date]

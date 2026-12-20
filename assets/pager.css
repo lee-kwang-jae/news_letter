@@ -7,6 +7,8 @@
 .pager .pg-dots{color:#718096;padding:0 2px}
 .pager .pg-info{margin-top:10px;font-size:.85rem;color:#718096}
 @media(max-width:600px){.pager a,.pager span.pg{min-width:34px;height:36px;padding:0 8px}}
+.pager a.pg-c,.pager span.pg-c{min-width:0;width:38px;height:38px;padding:0;border-radius:50%;font-size:1.25rem;line-height:1;display:inline-flex;align-items:center;justify-content:center;border:1px solid #cbd5e0;background:#fff;color:#2b6cb0;font-weight:700;text-decoration:none}
+.pager span.pg-c.off{color:#a0aec0;background:#f7fafc}
 /* 1분 음성 */
 #voice-box{margin:0 0 20px}
 .voice{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,#2b6cb0,#4299e1);color:#fff;box-shadow:0 4px 14px rgba(43,108,176,.25)}

@@ -6,13 +6,13 @@
 <title>매일전하는 이광재의원의 우리동네 하남소식</title>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="ko_KR"/>
-<meta property="og:url" content="https://lee-kwang-jae.github.io/news_letter/?104"/>
+<meta property="og:url" content="https://lee-kwang-jae.github.io/news_letter/?105"/>
 <meta property="og:site_name" content="매일전하는 이광재의원의 우리동네 하남소식"/>
 <meta property="og:title" content="매일전하는 이광재의원의 우리동네 하남소식"/>
 <meta property="og:description" content="이광재 국회의원 의정활동, 하남 지역 주요 뉴스, 하남 맘카페 HOT 이슈, 공공기관 소식지 &amp; 하남 행사일정 달력"/>
-<meta property="og:image" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-18/images/thumbnail-1218.jpg?v=2026121801"/>
-<meta property="og:image:url" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-18/images/thumbnail-1218.jpg?v=2026121801"/>
-<meta property="og:image:secure_url" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-18/images/thumbnail-1218.jpg?v=2026121801"/>
+<meta property="og:image" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-21/images/thumbnail-1221.jpg?v=2026122101"/>
+<meta property="og:image:url" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-21/images/thumbnail-1221.jpg?v=2026122101"/>
+<meta property="og:image:secure_url" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-21/images/thumbnail-1221.jpg?v=2026122101"/>
 <meta property="og:image:type" content="image/jpeg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
@@ -20,10 +20,10 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="매일전하는 이광재의원의 우리동네 하남소식"/>
 <meta name="twitter:description" content="이광재 국회의원 의정활동, 하남 지역 주요 뉴스, 하남 맘카페 HOT 이슈, 공공기관 소식지 &amp; 하남 행사일정 달력"/>
-<meta name="twitter:image" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-18/images/thumbnail-1218.jpg?v=2026121801"/>
+<meta name="twitter:image" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-21/images/thumbnail-1221.jpg?v=2026122101"/>
 <meta name="twitter:image:width" content="1200"/>
 <meta name="twitter:image:height" content="630"/>
-<link rel="image_src" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-18/images/thumbnail-1218.jpg?v=2026121801"/>
+<link rel="image_src" content="https://lee-kwang-jae.github.io/news_letter/issues/2026-12-21/images/thumbnail-1221.jpg?v=2026122101"/>
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSans.css" />
 <!-- 목차 '우하소' 필기체 (나눔손글씨 펜, 세 글자만 받아 가볍게) -->
@@ -812,8 +812,6 @@
             .article-card h3 { line-height: 1.4; }
         }
 </style>
-<link rel="stylesheet" href="assets/pager.css">
-<meta name="newsletter-root" content="./">
 <style id="daydots">
 /* 달력은 색 점만, 누른 날의 행사는 아래 목록으로 */
 .ev-cal > .ev-today, .ev-cal > .ev-head, .ev-cal > .ev-dow, .ev-cal > #ev-grid, .ev-cal > #ev-detail { display: none !important; }
@@ -841,22 +839,51 @@ html, body { overflow-anchor: none; }
 .dc-head button:disabled { opacity: .3; cursor: default; }
 .dc-note { font-size: 0.72rem; color: #718096; margin: 8px 2px 0; }
 .ev-item .ev-tag { margin-right: 6px; }
+/* 달력 안 글씨는 라이트(300) — 2026-12-21 사용자 요청. 월 제목(.dc-head strong)은 그대로 */
+#event-calendar .dc-chip, #event-calendar .dc-num, #event-calendar .ev-dow, #event-calendar .ev-legend span, #event-calendar .ev-item, #event-calendar .ev-item b, #event-calendar .ev-item a, #event-calendar .ev-item .ev-tag, #event-calendar .dc-note { font-weight: 300 !important; }
 @media (max-width: 600px) {
   .dc-cell { min-height: 52px; padding: 3px 0 5px; }
   .dc-dots { gap: 3px 2px; padding: 0 1px; } .dc-dots i { width: 21px; height: 9px; }
   .dc-num { font-size: 0.75rem; }
 }
 </style>
+<style>
+/* ===== 색상 계획 B안 (2026-12-21 사용자 확정): 카드 흰색·회색, 섹션 제목 바와 카드 왼쪽 띠는 섹션별 같은 색, 강조는 노랑(의원님 일정) ===== */
+body .section-title, body .section-title.blue, body .section-title.green, body .section-title.purple, body .section-title.orange, body .section-title.pink, body .section-title.teal { background: #2b6cb0 !important; }
+#lawmaker .article-card.card-field:not(.schedule-card), #lawmaker .article-card.card-press, #local-news .article-card, #public-news .article-card, #mom-cafe .article-card, .mom-issue-card { background-color: #ffffff !important; border: 1px solid #e2e8f0 !important; }
+#lawmaker .summary, #local-news .summary, #public-news .summary, #public-news .flex-summary { background: #f7fafc !important; border: 1px solid #edf2f7 !important; color: #2d3748 !important; }
+body .badge, body .badge.badge-field, body .badge.badge-press, #public-news .badge { background-color: #ebf4ff !important; color: #2b6cb0 !important; border: 1px solid #bee3f8 !important; }
+#lawmaker .schedule-card .summary { background: transparent !important; border: none !important; color: #3b2f05 !important; }
+#lawmaker .schedule-card .badge { background: #f59f00 !important; color: #fff !important; border: none !important; }
+.mom-issue-card { border-radius: 14px !important; padding: 22px !important; box-shadow: 0 4px 15px rgba(0,0,0,0.04); }
+.mom-issue-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.09); }
+.mom-issue-card h4 { color: #2b6cb0 !important; }
+.mom-point { background: #f7fafc !important; border-left: 2px solid #2b6cb0 !important; }
+
+/* B안: 섹션 제목 바와 카드 왼쪽 띠를 같은 색으로 */
+body .section-title.green { background: #2f855a !important; }
+body .section-title.pink { background: #b83280 !important; }
+body .section-title.purple { background: #553c9a !important; }
+body .section-title.orange { background: #c05621 !important; }
+#lawmaker .article-card.card-field:not(.schedule-card), #lawmaker .article-card.card-press { border-left: 4px solid #2b6cb0 !important; }
+#local-news .article-card { border-left: 4px solid #2f855a !important; }
+#mom-cafe .article-card, .mom-issue-card { border-left: 4px solid #b83280 !important; }
+.mom-issue-card h4 { color: #b83280 !important; }
+#public-news .article-card { border-left: 4px solid #553c9a !important; }
+#public-news .badge { background-color: #f3ebff !important; color: #553c9a !important; border: 1px solid #d9c8f5 !important; }
+</style>
+<link rel="stylesheet" href="assets/pager.css">
+<meta name="newsletter-root" content="./">
 </head>
 <body>
 <div class="container">
 <!-- 헤더 -->
 <div class="header-box">
   <a href="./" style="display: block; text-decoration: none; cursor: pointer;" title="홈으로 이동">
-    <img src="assets/top01.png?v=1218" alt="매일전하는 이광재의원의 우리동네 하남소식" style="width: 100%; height: auto; display: block; cursor: pointer;" onerror="this.src='assets/top.png'">
+    <img src="assets/top01.png?v=1221" alt="매일전하는 이광재의원의 우리동네 하남소식" style="width: 100%; height: auto; display: block; cursor: pointer;" onerror="this.src='assets/top.png'">
   </a>
   <div style="position: absolute; bottom: 12px; right: 16px; background: rgba(0, 0, 0, 0.3); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #ffffff; padding: 2px 8px; border-radius: 20px; font-size: 7px; font-weight: 600; border: 1px solid rgba(255, 255, 255, 0.3); opacity: 0.6;">
-    104호 | 2026년 12월 18일 발행
+    105호 | 2026년 12월 21일 발행
   </div>
 </div>
 <!-- VOICE:START -->
@@ -875,26 +902,26 @@ html, body { overflow-anchor: none; }
 </div>
 <!-- [고정] 지금의 하남 배너 (목차 바로 아래, 매호 유지 · 2026-11-30 사용자 요청 · 아래 style 포함 통째로 유지) -->
 <style>
-  .hn-box { margin: 0 0 28px; background: #0a4f4a; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(10, 79, 74, 0.22); }
+  .hn-box { margin: 0 0 28px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #319795; border-radius: 14px; overflow: hidden; }
   .hn-head { display: flex; align-items: center; gap: 14px; padding: 15px 18px; text-decoration: none; }
   .hn-head img { width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; display: block; }
   .hn-text { display: block; flex: 1; min-width: 0; text-align: left; line-height: 1.35; word-break: keep-all; }
   .hn-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 2px; }
-  .hn-title { display: block; font-size: 1.45rem; color: #99f6e4; letter-spacing: -0.5px; }
-  .hn-title b { color: #ffffff; font-weight: 800; }
-  .hn-sub { display: block; font-size: 0.9rem; color: #b9e3dc; margin-top: 2px; }
-  .hn-sub b { color: #ffffff; }
+  .hn-title { display: block; font-size: 1.45rem; color: #2c7a7b; letter-spacing: -0.5px; }
+  .hn-title b { color: #234e52; font-weight: 800; }
+  .hn-sub { display: block; font-size: 0.9rem; color: #2c7a7b; margin-top: 2px; }
+  .hn-sub b { color: #234e52; }
   .hn-sub span { white-space: nowrap; }
-  .hn-tags { display: block; font-size: 0.74rem; color: rgba(255, 255, 255, 0.5); margin-top: 5px; letter-spacing: -0.1px; }
-  .hn-tags .hn-hot { color: #fcd34d; font-weight: 700; }
+  .hn-tags { display: block; font-size: 0.74rem; color: rgba(35, 78, 82, 0.6); margin-top: 5px; letter-spacing: -0.1px; }
+  .hn-tags .hn-hot { color: #b45309; font-weight: 700; }
   .hn-tags span { white-space: nowrap; }
-  .hn-go { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; padding: 9px 12px 9px 15px; border-radius: 999px; background: #99f6e4; color: #0a4f4a; font-size: 0.88rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18); transition: background 0.15s, transform 0.15s; }
-  .hn-go i { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: #0a4f4a; color: #99f6e4; font-style: normal; font-size: 0.8rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
-  .hn-head:hover .hn-go { background: #ffffff; transform: translateY(-1px); }
-  .hn-head:active .hn-go { transform: translateY(1px); box-shadow: none; }
+  .hn-go { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #319795; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #23706f; transition: background 0.15s, transform 0.15s; }
+  .hn-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #319795; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
+  .hn-head:hover .hn-go { background: #2c7a7b; transform: translateY(-1px); }
+  .hn-head:active .hn-go { transform: translateY(2px); box-shadow: none; }
   @keyframes hn-nudge { 0%, 60%, 100% { transform: translateX(0); } 30% { transform: translateX(3px); } }
   @media (prefers-reduced-motion: reduce) { .hn-go i { animation: none; } }
-  @media (max-width: 380px) { .hn-go { padding: 7px 9px 7px 12px; font-size: 0.82rem; } }
+  @media (max-width: 380px) { .hn-go { padding: 9px 10px 9px 13px; font-size: 0.86rem; } }
 </style>
 <div class="hn-box hanamnow-banner">
   <a class="hn-head" href="https://hanamnow.com/" target="_blank" rel="noopener" title="지금의 하남 — 하남시 실시간 생활상황판 열기">
@@ -916,42 +943,68 @@ html, body { overflow-anchor: none; }
 </a>
 
 <!-- [의원님 일정] (12월 21일, 의원실 전달) -->
-<div class="article-card card-field" style="margin-bottom: 16px;">
-<div class="badge badge-field">의원님 일정</div>
-<div class="summary" style="text-align: left; word-break: keep-all;">
-<strong>12월 21일(월)</strong><br/>• 메가 성장 특위 전북분과 발대식에서 강연<br/>• 모두의 재정 개통 기념식 참석
+<style>
+  /* 의원님 일정 강조 카드: 파랑 계열 섹션의 보색인 황금빛 노랑(앰버). 지금의 하남 배너의 노란 강조(#fcd34d)와 같은 계열 */
+  #lawmaker .article-card.schedule-card { background: #fff3bf; border: 1px solid #f5d76e !important; border-left: 6px solid #f59f00 !important; box-shadow: none !important; color: #3b2f05; }
+  #lawmaker .schedule-card .badge { background: #f59f00; color: #ffffff; border: none; font-weight: 800; }
+  #lawmaker .schedule-card .summary { background: transparent; border: none; padding: 0; margin: 0; color: #3b2f05; text-align: left; word-break: keep-all; }
+  #lawmaker .schedule-card .sch-date { display: block; font-size: 1.2rem; font-weight: 800; color: #1a365d; letter-spacing: -0.5px; margin-bottom: 6px; }
+  #lawmaker .schedule-card .sch-item { display: block; font-size: 1rem; font-weight: 600; line-height: 1.6; padding: 6px 0; border-top: 1px solid rgba(180, 120, 0, 0.22); }
+  #lawmaker .schedule-card .source { color: #7a6420; margin-top: 4px; }
+</style>
+<div class="article-card card-field schedule-card" style="margin-bottom: 16px;">
+<div class="badge badge-field">12월 21일(월) 의원님 일정</div>
+<div class="summary">
+<span class="sch-item">• 메가 성장 특위 전북분과 발대식에서 강연</span><span class="sch-item">• 모두의 재정 개통 기념식 참석</span>
 </div>
 <div class="source">
 출처: 이광재 의원실
 </div>
 </div>
 
-<!-- [현장일지] (네이버 블로그: 대학의 담장을 허물면 대한민국이 삽니다 – 대학도시 전략) -->
+<!-- [현장일지] (네이버 블로그: 대한민국을 한 시간 생활권으로 – 시공간 혁명을 시작하자) -->
 <div class="article-card card-field">
 <div class="badge badge-field">현장일지</div>
-<h3><a href="https://blog.naver.com/lee_kwang_jae/224520367514" target="_blank" style="color: inherit; text-decoration: none;">이광재의원, "대학의 담장을 허물면 대한민국이 삽니다" — 대학도시 전략</a></h3>
+<h3><a href="https://blog.naver.com/lee_kwang_jae/224521786080" target="_blank" style="color: inherit; text-decoration: none;">이광재의원, "대한민국을 한 시간 생활권으로 – 시공간 혁명을 시작하자"</a></h3>
 <div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
-• 서울 원룸 월세는 70만 원을 웃돌지만 기숙사 수용률은 13%, 전국 400개 대학은 위기<br/>• 용적률·층수 규제를 풀어 기숙사를 높이 지으면 청년 주거비를 절반 이하로 절감 가능<br/>• 캠퍼스를 '일자리 발전소'로… 이전 공공기관·기업과 계약학과·사내벤처 결합<br/>• 은퇴자가 지방 대학 캠퍼스에서 배움을 이어가는 '은퇴자 도시' 제안<br/>• 교육용지 규제, 용적률 150%·7층 제한 등 중첩 규제 혁파 촉구
+• 호남고속철과 원주~강릉 철도, 반대 속에서도 놓은 뒤 지역이 살아난 사례<br/>• '전국 1시간 생활권'을 국가 목표로… 철도·버스를 '패스' 한 장으로 연결<br/>• 타당성 조사부터 착공까지 기간을 줄이고, AI·교통 빅데이터로 철도 시간표 앞당기기<br/>• 수도권은 신도시 공급과 맞물려 철도망 우선, 국가가 역세권 부지를 매입해 개발이익 환원<br/>• 유레일패스처럼 한·중·일·러 철도를 잇는 '아시아 청소년 레일패스' 제안
 <div style="margin-top: 14px; text-align: center;">
-  <img src="issues/2026-12-18/images/121801.jpg" alt="민주당 1030 청년정책단 대학-도시 세미나에서 발언하는 이광재 의원 현장일지 사진" style="width: 100%; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #cbd5e0; cursor: pointer; display: block; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" onclick="openImageModal(this.src)" title="클릭하여 원본 보기">
+  <img src="issues/2026-12-21/images/122101.jpg" alt="대한민국 한 시간 포럼에서 발언하는 이광재 의원 현장일지 사진" style="width: 100%; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #cbd5e0; cursor: pointer; display: block; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" onclick="openImageModal(this.src)" title="클릭하여 원본 보기">
 </div>
-<div style="margin-top: 14px; font-size: 0.9em; color: #718096;"><a href="https://blog.naver.com/lee_kwang_jae/224520367514" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">현장일지 전문 보기 (이광재 블로그) →</a></div>
+<div style="margin-top: 14px; font-size: 0.9em; color: #718096;"><a href="https://blog.naver.com/lee_kwang_jae/224521786080" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">현장일지 전문 보기 (이광재 블로그) →</a></div>
 </div>
 <div class="source">
 출처: 이광재 공식 네이버 블로그
 </div>
 </div>
 
-<!-- [언론보도] (KBS: 민주당 청년정책단 '대학-도시' 세미나) -->
-<div class="article-card card-press" style="margin-top: 16px;">
-<div class="badge badge-press">언론보도</div>
-<h3><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741556&amp;ref=A" target="_blank" style="color: inherit; text-decoration: none;">이광재의원 "지방 대학 캠퍼스에 일자리 발전소를 만들면 안 되나"</a></h3>
+<!-- [이광재TV] (유튜브 숏폼 영상) -->
+<div class="article-card card-field" style="margin-top: 16px;">
+<div class="badge badge-field">이광재TV</div>
+<h3><a href="https://youtube.com/shorts/c_UmBtGgtOI" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;" title="클릭하여 영상 보기">이광재의원, "민주당, 다시 태어나야 합니다"</a></h3>
 <div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
-더불어민주당 1030 청년정책단이 17일 국회에서 '대학-도시' 세미나를 열고 청년층 의견을 수렴했습니다. 이광재 의원은 "지방 대학 캠퍼스가 보통 40만 평인데 여기에 일자리 발전소를 만들면 안 되나"라며, 케임브리지는 2만 개 이상의 일자리를 만들었고 자신이 객좌교수로 있던 중국 칭화대에는 구글이 들어와 있다고 말했습니다. 이 의원은 캠퍼스 안에 기업이 들어오게 하자며 세제 혜택 강화와 계약학과 설립 활성화를 제안했습니다.
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741556&amp;ref=A" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (KBS) →</a></div>
+<div style="margin-top: 14px; margin-bottom: 12px; display: flex; justify-content: center;">
+  <div id="yt-container-c_UmBtGgtOI" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 9/16; border-radius: 16px; overflow: hidden; border: 1px solid #cbd5e0; box-shadow: 0 8px 24px rgba(0,0,0,0.2); display: block; background: #000;">
+    <!-- YT-PLAY:START --><iframe src="https://www.youtube.com/embed/c_UmBtGgtOI?playsinline=1&amp;rel=0" title="이광재TV 쇼츠" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-poster="shorts_1221_poster.jpg" style="width:100%;height:100%;border:0;display:block"></iframe><!-- YT-PLAY:END -->
+  </div>
+</div>
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://youtube.com/shorts/c_UmBtGgtOI" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">유튜브에서 보기 (이광재 TV) →</a></div>
 </div>
 <div class="source">
-출처: KBS (정연우 기자)
+출처: 이광재 공식 유튜브 (이광재 TV)
+</div>
+</div>
+
+<!-- [언론보도] (녹색경제신문: 대한민국 한 시간 포럼 출범 토론회) -->
+<div class="article-card card-press" style="margin-top: 16px;">
+<div class="badge badge-press">언론보도</div>
+<h3><a href="https://www.greened.kr/news/articleView.html?idxno=358019" target="_blank" style="color: inherit; text-decoration: none;">이광재의원 등 '대한민국 한 시간 포럼' 출범 토론회… 철도로 역세권 일자리 해법 모색</a></h3>
+<div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
+복기왕 의원이 18일 국회의원회관에서 이광재·김태년 의원 등과 함께 '대한민국 한 시간 포럼' 출범 기념 토론회를 열었습니다. 정부가 공개한 제5차 국가철도망 구축계획안(신규 75건, 사업비 103조 6000억 원)이 논의의 출발점이었고, 발제자들은 철도 투자의 성과를 주민이 직장·학교·병원에 얼마나 쉽게 가는지로 평가하자고 했습니다. 공공기관 2차 이전 때 기존 역 주변을 우선 검토하는 방안과 광역철도 운영비 분담 기준도 논의됐습니다.
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.greened.kr/news/articleView.html?idxno=358019" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (녹색경제신문) →</a></div>
+</div>
+<div class="source">
+출처: 녹색경제신문 (박웅현 기자)
 </div>
 </div>
 
@@ -963,35 +1016,35 @@ html, body { overflow-anchor: none; }
 
 <!-- 지역 뉴스 기사 1 -->
 <div class="article-card">
-<h3><a href="https://www.discoverynews.kr/news/articleView.html?idxno=1110099" target="_blank" style="color: inherit; text-decoration: none;">최승태 하남시의원, AI 시대 대응 '하남형 독서 포인트제' 도입 제안</a></h3>
+<h3><a href="https://ic.newdaily.co.kr/site/data/html/2026/12/21/2026122150010.html" target="_blank" style="color: inherit; text-decoration: none;">하남 감일지구, 철도 사각지대 벗어나 강남 역세권 도약</a></h3>
 <div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
-최승태 하남시의원이 17일 제355회 정례회 제2차 본회의 5분 자유발언에서 인공지능(AI) 시대에 대응하는 '하남형 독서 포인트제' 도입을 제안했습니다. 도서 대출, 독서일지 작성, 독서토론, 관련 프로그램 참여에 포인트를 주고 지역화폐 전환이나 도서 구입에 쓰도록 하자는 구상입니다. 공공도서관·작은도서관·지역서점·학교·마을공동체를 이어 독서토론과 인문학 프로그램이 계속되는 독서 생태계를 만들어야 한다고 밝혔습니다.
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.discoverynews.kr/news/articleView.html?idxno=1110099" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (디스커버리뉴스) →</a></div>
+제5차 국가철도망 구축계획(2026~2035)안에 '위례신사선 하남 연장(위례~감일)'이 신규 반영되면서 감일지구가 주목받고 있습니다. 서울 송파·위례와 맞닿은 '준강남' 입지에도 지구 안에 지하철역이 없어 출퇴근 불편이 컸는데, 기존에 추진 중인 3호선 연장선(송파하남선)과 함께 '더블 역세권'을 갖추게 됐다는 설명입니다. 다만 이달 말 확정·고시 뒤에도 예비타당성조사와 기본계획 등이 남아 있어 실제 개통까지는 시간이 걸릴 것이라고 전문가들은 말했습니다.
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://ic.newdaily.co.kr/site/data/html/2026/12/21/2026122150010.html" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (뉴데일리) →</a></div>
+</div>
+<div class="source">
+출처: 뉴데일리 (송원영 기자)
+</div>
+</div>
+<!-- 지역 뉴스 기사 2 -->
+<div class="article-card" style="margin-top: 16px;">
+<h3><a href="https://www.discoverynews.kr/news/articleView.html?idxno=1110335" target="_blank" style="color: inherit; text-decoration: none;">'제3회 하남 브레이킹 잼' 개최… 7개국 선수 참가해 국제 교류의 장</a></h3>
+<div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
+하남시브레이킹단과 하남시브레이킹협회가 공동 주최한 '제3회 하남 브레이킹 잼'이 19일 하남시청 별관에서 열렸습니다. 한국·일본·대만·중국·미국·튀르키예·스웨덴 7개국 선수가 2대2 오픈 배틀과 청소년 1대1 배틀을 겨뤘고, 2대2에서는 한국 원웨이크루가 우승했습니다. 청소년 1대1은 중국 루이스 샨이 정상에 올랐으며 최우수선수상은 일본 히로야가 받았습니다. 창단 10년을 맞은 하남시브레이킹단은 지난 11월 대만 국제대회에서 우승과 준우승을 차지했고, 이런 교류가 국제대회 개최로 이어졌다는 평가입니다.
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.discoverynews.kr/news/articleView.html?idxno=1110335" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (디스커버리뉴스) →</a></div>
 </div>
 <div class="source">
 출처: 디스커버리뉴스 (이명수 기자)
 </div>
 </div>
-<!-- 지역 뉴스 기사 2 -->
-<div class="article-card" style="margin-top: 16px;">
-<h3><a href="https://www.newstoday.or.kr/news/articleView.html?idxno=27919" target="_blank" style="color: inherit; text-decoration: none;">강성삼 도의원, 성남·하남소방서 찾아 의용소방대원 현장 의견 청취</a></h3>
-<div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
-경기도의회 안전행정위원회 강성삼 의원(하남2)이 지난 15일 성남소방서와 하남소방서를 찾아 의용소방대원, 소방서 담당자들과 운영 현황과 현장의 어려움을 들었습니다. 강 의원이 회장인 '경기도 의용소방대 발전 방안 정책 연구회'의 연구용역을 맡은 한국행정학회의 현장 인터뷰에 참여한 자리로, 인력 확보와 조직 운영, 교육훈련, 처우개선이 논의됐습니다. 강 의원은 현장에 도움이 되는 정책을 마련하겠다고 밝혔습니다.
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.newstoday.or.kr/news/articleView.html?idxno=27919" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (뉴스투데이24) →</a></div>
-</div>
-<div class="source">
-출처: 뉴스투데이24
-</div>
-</div>
 <!-- 지역 뉴스 기사 3 -->
 <div class="article-card" style="margin-top: 16px;">
-<h3><a href="https://www.ehanam.net/news/articleView.html?idxno=31356" target="_blank" style="color: inherit; text-decoration: none;">경기도교육청, 학교 전기요금 진단으로 연간 17억 원 아낀다</a></h3>
+<h3><a href="https://www.kmib.co.kr/article/20261220501304" target="_blank" style="color: inherit; text-decoration: none;">위례선 트램 개통, 내년으로 연기</a></h3>
 <div class="summary" style="text-align: left; word-break: keep-all; letter-spacing: -0.3px;">
-경기도교육청이 관내 학교 전기요금을 전수 진단해 2027년 상반기까지 연간 약 17억 4천만 원을 아끼겠다고 15일 밝혔습니다. 2022년 1월부터 2026년 7월까지 고객번호 2,828개를 분석한 결과 선택요금 변경 195곳, 역률 개선 1,579곳, 할인 미적용 50곳이 확인됐고 그동안 학교가 더 낸 요금은 약 60억 8천만 원으로 추정됩니다. 역률 개선 시설비 16억 2천만 원은 평균 1.2년이면 회수할 수 있고, 절감액은 교육활동비로 쓰입니다.
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.ehanam.net/news/articleView.html?idxno=31356" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (하남신문) →</a></div>
+서울 송파구와 경기 하남·성남시를 잇는 위례선 트램의 개통이 내년으로 미뤄졌습니다. 당초 이달 개통할 예정이었으나 운행 안전 확보와 관련 법·제도 정비 등을 이유로 연기됐다고 합니다. 20일 성남시 수정구 위례중앙광장을 지나는 트램 선로 주변은 개통이 늦어진 탓에 한산한 모습이었습니다. 서울시는 내년 상반기 중 개통 일정을 확정해 발표할 계획이라고 밝혔습니다.
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.kmib.co.kr/article/20261220501304" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">기사 원문 보기 (국민일보) →</a></div>
 </div>
 <div class="source">
-출처: 하남신문
+출처: 국민일보 (연합뉴스 사진)
 </div>
 </div>
 </div>
@@ -1003,26 +1056,26 @@ html, body { overflow-anchor: none; }
 <p style="color:#4a4a4a; font-size:0.93rem; margin-bottom:18px;">이번 주 하남 지역 맘카페(미사맘스클럽)에서 많이 오르내린 HOT 이슈 TOP 3입니다.</p>
 
 <div class="mom-issue-card">
-<h4>1. [육아] "아기 어린이집, 시립이 좋은 이유가 있을까요?"… 가정 어린이집과 시립 사이 예비 학부모 고민</h4>
-<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 "11월에 아기를 낳아 어린이집 등록을 하려는데, 가정 어린이집은 원바이원이라 하고 대부분 시립이 좋다고들 하는데 이유가 뭐냐"는 글이 올라왔습니다. 가정 어린이집은 아파트 안에 여러 곳 있지만 시립은 근처에 없고 길 건너 꽤 걸어가야 해서, 그럴 만한 장점이 무엇인지 물었습니다.</div>
-<div class="mom-point">주민 포인트: 단지 안 가정 어린이집과 거리가 먼 시립 어린이집 사이에서 고민할 때는 통원 거리, 입소 대기 순번, 운영 방식을 직접 비교해 보는 것이 좋겠습니다. 신청 시기와 방법은 하남시 보육 안내에서 확인하는 것이 안전합니다.</div>
-<div class="mom-reaction">주민 반응: 같은 시기 다른 하남 카페(아이품애)에는 시립미사자연어린이집에 5살 아이를 보내는 학부모가, 원장선생님과 이야기하다 보면 어린이집 운영에 대한 열정과 아이들을 사랑하는 마음이 느껴진다는 후기를 남겼습니다. 미사맘스클럽에는 신학기 어린이집 추천을 구하는 글도 이어졌습니다.</div>
-<div class="source" style="margin-top: 8px;">출처: 네이버 카페 (미사맘스클럽, 아이품애)</div>
+<h4>1. [육아] "눈앞에 다가온 긴긴 겨울방학"… 맞벌이 학부모의 방학 돌봄 고민</h4>
+<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 미사 지역에서 일을 시작할지 고민 중인 학부모가 "눈앞에 다가온 긴긴 겨울방학이 문제"라며 조언을 구하는 글을 올렸습니다. 방학 동안 돌봐줄 어른 없이 아이들끼리 지내야 해 걱정이 이만저만이 아니라고 했습니다.</div>
+<div class="mom-point">주민 포인트: 방학 중 돌봄은 초등돌봄센터, 학원, 방과후, 점심까지 주는 오전 방학특강을 함께 엮어 해결했다는 경험담이 나왔습니다. 하남시종합사회복지관 겨울방학특강이 12월 30일까지 방문 선착순 접수 중이니, 이번 호 공공기관 소식지에서 강좌와 접수 방법을 확인해 보세요.</div>
+<div class="mom-reaction">주민 반응: 댓글에는 "초등돌봄센터(점심 신청 가능)+학원+방과후를 이용한다"는 경험과, "점심·간식을 챙겨 두고 출근하면 아이들이 생각보다 훨씬 잘한다, 홈캠으로 한 번씩 확인했다"는 조언이 이어졌습니다. 3학년은 돌봄교실이 안 되는 것 아니냐며 애매하다는 반응도 있었습니다.</div>
+<div class="source" style="margin-top: 8px;">출처: 네이버 카페 (미사맘스클럽)</div>
 </div>
 
 <div class="mom-issue-card">
-<h4>2. [교육] "[하남 미사 입시막썰] page 1 고교선택 stage"… 미사 거주 학부모의 입시 체험기 연재</h4>
-<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 메디컬 진학을 꿈꾸는 자녀를 둔 학부모가 '초보 입시 체험기' 연재를 시작했습니다. 첫 편은 고교 선택 단계로, 둘째가 초등 3학년 겨울방학 때 미사로 이사 온 이야기로 시작합니다. 글쓴이는 고등학교를 묻거나 추적하면 연재를 중단하겠다고 당부했습니다.</div>
-<div class="mom-point">주민 포인트: 미사에서 자녀의 진학을 준비하는 학부모가 참고할 만한 한 가정의 경험담입니다. 학교별 배정과 전형은 해마다 달라질 수 있으니 교육지원청과 학교 안내로 함께 확인하는 것이 좋겠습니다.</div>
-<div class="mom-reaction">주민 반응: 게시된 지 몇 시간 안 된 첫 글이라 댓글 반응은 원문에서 확인할 수 있습니다. 같은 기간 중등맘 카페에는 '미사 은가람중학교에 관심 있는 엄마'라는 글이 올라와 학교 선택에 대한 관심이 이어졌습니다.</div>
-<div class="source" style="margin-top: 8px;">출처: 네이버 카페 (미사맘스클럽, 중등맘)</div>
+<h4>2. [맛집] "미사역 붕어빵 최고 맛집"… 케이찹사라다 안 붕어빵 후기</h4>
+<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 "미사역 근처에 붕어빵 파는 곳을 아시느냐"는 문의가 올라온 뒤, 다른 회원이 케이찹사라다 안에서 파는 붕어빵 후기를 남겼습니다. 추운 금요일엔 사람이 많아 그냥 지나쳤다가 다음 날 낮에 아이들에게 사 줬더니 너무 맛있다고 했고, 뉴텔라슈크림도 식을까 봐 잠바 안에 넣어 왔는데 바삭한 잉어빵이었다고 합니다.</div>
+<div class="mom-point">주민 포인트: 붕어빵 가게가 드문 요즘 미사역 근처 판매처를 찾는 분께 참고가 됩니다. 손님이 많아 바로바로 따뜻한 것을 먹을 수 있다는 후기지만, 추운 날에는 줄이 길 수 있으니 시간대를 살펴보고 가는 것이 좋겠습니다.</div>
+<div class="mom-reaction">주민 반응: 댓글에는 호칭을 보니 부모님과 따님이 하시는 것 같다며 잘되면 좋겠다는 응원과, 근처를 지나왔는데 오늘도 사람이 많았다는 목격담이 달렸습니다.</div>
+<div class="source" style="margin-top: 8px;">출처: 네이버 카페 (미사맘스클럽)</div>
 </div>
 
 <div class="mom-issue-card">
-<h4>3. [생활] "이쁘게 생긴 곳은 맛이 없더라구요"… 크리스마스케이크 예약 추천 문의</h4>
-<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 "크리스마스케이크를 예약하려는데 예쁘게 생긴 곳은 맛이 없더라, 예쁘고 맛도 좋은 곳을 추천해 달라"는 글이 올라왔습니다. 성탄절을 일주일 앞두고 케이크 예약처를 찾는 문의가 이어지고 있습니다.</div>
-<div class="mom-point">주민 포인트: 성탄절 케이크는 예약이 일찍 마감되는 경우가 많아, 원하는 곳이 있다면 수령 날짜와 픽업 시간대를 미리 확인하고 예약하는 것이 좋겠습니다.</div>
-<div class="mom-reaction">주민 반응: 같은 카페에는 '미니 홀케이크나 조각케이크 맛집 알려 주세요'라는 글도 올라와, 소규모 케이크를 찾는 가정도 많은 것으로 보입니다.</div>
+<h4>3. [생활] "미사역 놀거리"… 초등 고학년·중학생 아들과 갈 만한 곳 추천</h4>
+<div class="mom-detail"><strong>현황:</strong> 미사맘스클럽에 "중등·초등 고학년 아들들과 미사역에 갈 건데 밥 먹고 놀거리가 고민"이라며, 방탈출과 오락실이 있는지, 다른 놀거리는 무엇이 있는지 묻는 글이 올라왔습니다.</div>
+<div class="mom-point">주민 포인트: 댓글로는 볼링장, 만화카페, 코인노래방, 스크린야구·사격·당구를 할 수 있는 곳이 추천됐고, 같은 건물에 볼링장과 롤러장도 있다는 정보가 나왔습니다. 이용 연령과 시간, 요금은 매장에 미리 확인하고 가는 것이 안전합니다.</div>
+<div class="mom-reaction">주민 반응: "중학생들도 많이 온다"는 댓글이 달려, 방학을 앞두고 또래 아이들이 함께 갈 곳을 찾는 가정에 도움이 될 만한 정보로 보입니다.</div>
 <div class="source" style="margin-top: 8px;">출처: 네이버 카페 (미사맘스클럽)</div>
 </div>
 
@@ -1032,18 +1085,18 @@ html, body { overflow-anchor: none; }
 <!-- [고정] 복지 길잡이 배너 (공공기관 소식지 바로 위, 매호 유지 · 2026-11-30 사용자 요청 · 아래 style 포함 통째로 유지) -->
 <style>
   .bj-box, .bj-box * { box-sizing: border-box; }
-  .bj-box { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 34px 0 24px; padding: 18px 20px; background: #f0fdfa; border: 1px solid #99f6e4; border-left: 5px solid #0a4f4a; border-radius: 14px; text-decoration: none; color: #1f2d2b; transition: box-shadow 0.15s, transform 0.15s; }
-  .bj-box:hover { box-shadow: 0 6px 18px rgba(10, 79, 74, 0.14); transform: translateY(-1px); }
+  .bj-box { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 34px 0 24px; padding: 18px 20px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #319795; border-radius: 14px; text-decoration: none; color: #234e52; transition: transform 0.15s; }
+  .bj-box:hover { transform: translateY(-1px); }
   .bj-text { flex: 1 1 260px; min-width: 0; text-align: left; word-break: keep-all; line-height: 1.45; }
-  .bj-eyebrow { display: block; font-size: 0.78rem; font-weight: 700; color: #0f766e; letter-spacing: 0.2px; margin-bottom: 3px; }
-  .bj-title { display: block; font-size: 1.28rem; font-weight: 800; color: #0a4f4a; letter-spacing: -0.5px; }
-  .bj-title em { font-style: normal; color: #c2410c; }
-  .bj-sub { display: block; font-size: 0.9rem; color: #3f5753; margin-top: 4px; }
-  .bj-sub b { color: #0a4f4a; }
-  .bj-note { display: block; font-size: 0.74rem; color: rgba(31, 45, 43, 0.5); margin-top: 6px; }
-  .bj-go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #0a4f4a; color: #ffffff; font-size: 0.95rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2); transition: background 0.15s; }
-  .bj-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #99f6e4; color: #0a4f4a; font-style: normal; font-size: 0.85rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
-  .bj-box:hover .bj-go { background: #0f766e; }
+  .bj-eyebrow { display: block; font-size: 0.78rem; font-weight: 700; color: #2c7a7b; letter-spacing: 0.2px; margin-bottom: 3px; }
+  .bj-title { display: block; font-size: 1.28rem; font-weight: 800; color: #234e52; letter-spacing: -0.5px; }
+  .bj-title em { font-style: normal; color: #b45309; }
+  .bj-sub { display: block; font-size: 0.9rem; color: #2c7a7b; margin-top: 4px; }
+  .bj-sub b { color: #234e52; }
+  .bj-note { display: block; font-size: 0.74rem; color: rgba(35, 78, 82, 0.55); margin-top: 6px; }
+  .bj-go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #319795; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #23706f; transition: background 0.15s; }
+  .bj-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #319795; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
+  .bj-box:hover .bj-go { background: #2c7a7b; }
   @media (prefers-reduced-motion: reduce) { .bj-go i { animation: none; } }
   @media (max-width: 600px) {
     .bj-box { padding: 15px 16px 14px; gap: 12px; margin-bottom: 4px; }
@@ -1064,52 +1117,49 @@ html, body { overflow-anchor: none; }
 <!-- ===== 섹션 4: 공공기관 소식지 ===== -->
 <div id="public-news">
 <div class="section-title purple">공공기관 소식지</div>
-<p style="color:#4a4a4a; font-size:0.93rem; margin-bottom:18px;">2026년 12월 18일 기준 하남시·공공기관 주요 안내입니다.</p>
+<p style="color:#4a4a4a; font-size:0.93rem; margin-bottom:18px;">2026년 12월 21일 기준 하남시·공공기관 주요 안내입니다.</p>
 
 <!-- 공공 1 -->
 <div class="article-card">
-<div class="badge" style="background-color: #f3e8ff; color: #6b21a8; border: 1px solid #e9d5ff;">하남시 | 12.29 개관</div>
-<h3><a href="https://www.hanam.go.kr/www/selectBbsNttView.do?key=10221&amp;bbsNo=1164&amp;nttNo=505012&amp;searchCtgry=&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;integrDeptCode=&amp;selectPageUnit=" target="_blank" style="color: inherit; text-decoration: none;">하남시어린이영어도서관 12월 29일 개관… 안전하고 쾌적한 이용을 위한 '사전예약제' 운영</a></h3>
+<div class="badge" style="background-color: #f3e8ff; color: #6b21a8; border: 1px solid #e9d5ff;">하남시종합사회복지관 | 12.30 접수 마감</div>
+<h3><a href="https://holthanam.or.kr/front/community/p0302/id/465" target="_blank" style="color: inherit; text-decoration: none;">하남시종합사회복지관 2027 겨울방학특강 수강생 모집</a></h3>
 <div class="summary flex-summary" style="display: flex; gap: 16px; text-align: left; word-break: keep-all; letter-spacing: -0.3px; background: rgba(255, 255, 255, 0.75); border: 1px solid #e9d5ff; color: #4c1d95; padding: 14px; border-radius: 8px;">
 <div style="flex: 1;">
-<b>"개관일부터 내년 2월 말까지 방문 사전예약제 한시 운영"</b><br/>
-하남시 최초의 어린이 영어 특화 도서관이 12월 29일 문을 엽니다. 겨울방학과 맞물려 많은 어린이와 보호자가 몰릴 것으로 보여 개관일부터 내년 2월 말까지 사전예약제를 운영하고, 하루 3회 회차당 230명(전체 330석의 약 70%)이 이용할 수 있습니다. 예약하지 못한 시민은 회차 중 퇴실 인원만큼 현장 대기 순서대로 입장합니다.<br/><br/>
-<b>예약:</b> 이용일 7일 전 오전 10시부터 (개관일 이용은 12월 22일 오전 10시부터)<br/>
-📍 <b>장소:</b> 하남시어린이영어도서관 (미사강변남로 65, 망월동 · 지하 1층~지상 4층)<br/>
-<b>시설:</b> 영어 원서 3만 권, 연령별 독서·체험 공간, 원어민 직원 4명이 스토리텔링·동화 구연 진행<br/>
-<b>문의:</b> 하남시 공보담당관 공보팀 031-790-6061
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.hanam.go.kr/www/selectBbsNttView.do?key=10221&amp;bbsNo=1164&amp;nttNo=505012&amp;searchCtgry=&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;integrDeptCode=&amp;selectPageUnit=" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">공지 보기 (하남시청 보도자료) →</a></div><div style="margin-top: 6px; font-size: 0.9em; color: #718096;"><a href="https://www.hanamlib.go.kr/englib" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">예약하기 (하남시어린이영어도서관) →</a></div>
+<b>"책 만들기부터 글쓰기, 드로잉, 요리, 미디어 제작까지"</b><br/>
+겨울방학 아동 특강 수강생을 모집합니다. 개설 강좌는 '뚝딱! 나만의 동화책 만들기', 시네마글쓰기캠프, 드로잉으로 놀자, 꼬마제빵사의 방학, 꼬마요리사의 방학, 주산암산, AI와 함께하는 미디어 제작교실, 바둑, 체스입니다.<br/><br/>
+<b>일시:</b> 접수 12월 17일(목)~30일(수) / 활동 2027년 1월 4일~2월 26일<br/>
+📍 <b>장소:</b> 하남시종합사회복지관 1층 안내데스크 (덕풍천서로 9)<br/>
+<b>대상:</b> 아동 (강좌별 참여 연령 상이)<br/>
+<b>신청:</b> 1층 안내데스크 방문 접수, 선착순이라 조기 마감될 수 있음 (단기 특강이라 감면 혜택 미적용)<br/>
+<b>문의:</b> 031-790-2900
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://holthanam.or.kr/front/community/p0302/id/465" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">공지 보기 (하남시종합사회복지관) →</a></div><div style="margin-top: 6px; font-size: 0.9em; color: #718096;"><a href="https://holthanam.or.kr/front/education/p0502" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">강좌 상세 보기 (하남시종합사회복지관) →</a></div>
 </div>
 <div class="img-box" style="width: 240px; flex-shrink: 0;">
-<img src="issues/2026-12-18/images/121802.jpg" alt="하남시어린이영어도서관 입구에서 원어민 직원들이 함께한 개관 안내 사진" style="width: 100%; height: auto; max-height: 340px; object-fit: contain; background-color: #ffffff; border-radius: 12px; border: 1px solid #cbd5e0; cursor: pointer;" onclick="openImageModal(this.src)" title="클릭하여 원본 보기">
+<img src="issues/2026-12-21/images/122102.jpg" alt="하남시종합사회복지관 2027 겨울방학특강 수강생 모집 포스터" style="width: 100%; height: auto; max-height: 340px; object-fit: contain; background-color: #ffffff; border-radius: 12px; border: 1px solid #cbd5e0; cursor: pointer;" onclick="openImageModal(this.src)" title="클릭하여 원본 보기">
 </div>
 </div>
 <div class="source">
-출처: 하남시청 보도자료 (공보담당관)
+출처: 하남시종합사회복지관 참여자 모집
 </div>
 </div>
 
 <!-- 공공 2 -->
 <div class="article-card" style="margin-top: 16px;">
-<div class="badge" style="background-color: #f3e8ff; color: #6b21a8; border: 1px solid #e9d5ff;">감일도서관 | 12.21 접수</div>
-<h3><a href="https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&amp;bbsNo=230&amp;nttNo=90191&amp;integrDeptCode=gamlib" target="_blank" style="color: inherit; text-decoration: none;">감일도서관 2027 겨울독서교실 프로그램 안내 — 12월 21일 오전 10시 선착순 접수</a></h3>
+<div class="badge" style="background-color: #f3e8ff; color: #6b21a8; border: 1px solid #e9d5ff;">하남시 평생학습포털 | 이용 안내</div>
+<h3><a href="https://hanam.gseek.kr/user/homepage/notice/view?seq=1046" target="_blank" style="color: inherit; text-decoration: none;">하남시 평생학습포털 이용 안내 — 경기도 통합 회원 가입 하나로 연계 시군 이용</a></h3>
 <div class="summary flex-summary" style="display: flex; gap: 16px; text-align: left; word-break: keep-all; letter-spacing: -0.3px; background: rgba(255, 255, 255, 0.75); border: 1px solid #e9d5ff; color: #4c1d95; padding: 14px; border-radius: 8px;">
 <div style="flex: 1;">
-<b>"책 읽기와 놀이 활동으로 생각하는 힘 키우기"</b><br/>
-감일도서관이 예비 초등 어린이를 위한 겨울독서교실 두 과정을 운영합니다. '국어가 필요해! 국어 잘하는 어린이 만들기'는 재료비가 없고, '문해력 UP고 가는 그림책 읽기'는 재료비 6,000원입니다.<br/><br/>
-<b>일시:</b> 국어 과정 1월 19일(화)~22일(금) 10:00~11:30 / 그림책 과정 1월 26일(화)~29일(금) 13:30~15:00<br/>
-📍 <b>장소:</b> 감일도서관 3층 문화교실<br/>
-<b>대상:</b> 예비 초등 4~5학년(국어, 15명) · 2~3학년(그림책, 15명)<br/>
-<b>신청:</b> 12월 21일(월) 오전 10시부터 선착순, 감일도서관 홈페이지 &gt; 독서문화행사 &gt; 독서문화프로그램<br/>
-<b>문의:</b> 031-5182-1027
-<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&amp;bbsNo=230&amp;nttNo=90191&amp;integrDeptCode=gamlib" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">공지 보기 (하남시 감일도서관) →</a></div>
-</div>
-<div class="img-box" style="width: 240px; flex-shrink: 0;">
-<img src="issues/2026-12-18/images/121803.jpg" alt="감일도서관 2027 겨울독서교실 프로그램 안내 포스터" style="width: 100%; height: auto; max-height: 340px; object-fit: contain; background-color: #ffffff; border-radius: 12px; border: 1px solid #cbd5e0; cursor: pointer;" onclick="openImageModal(this.src)" title="클릭하여 원본 보기">
+<b>"통합 회원 가입 하나로 연계 시군을 같은 ID로"</b><br/>
+하남시 평생학습포털은 경기도 평생학습포털 통합 회원으로 가입하면 연계된 시군을 같은 아이디로 이용할 수 있습니다. 모바일 소식지를 신청하면 신규 평생학습 강좌가 열릴 때 문자 안내를 받을 수 있습니다.<br/><br/>
+<b>안내 항목:</b> 시작하기(통합회원 가입, 모바일 소식지 신청) / 수강할 때(프로그램 참여 안내, 오프라인 학습내역 확인) / 수강 후(수료증 확인) / 함께 이용(온라인 학습 사이트, 하남시 내 평생교육기관)<br/>
+<b>대상:</b> 하남시 평생학습 이용 시민<br/>
+<b>신청:</b> 평생학습포털 공지사항의 각 안내 '바로가기' (12월 18일 수정)<br/>
+<b>문의:</b> 하남시평생학습관 031-790-6009
+<div style="margin-top: 12px; font-size: 0.9em; color: #718096;"><a href="https://hanam.gseek.kr/user/homepage/notice/view?seq=1046" target="_blank" style="color: #3182ce; font-weight: bold; text-decoration: none;">공지 보기 (하남시 평생학습포털) →</a></div>
 </div>
 </div>
 <div class="source">
-출처: 하남시 감일도서관 공지사항
+출처: 하남시 평생학습포털 공지사항
 </div>
 </div>
 
@@ -1128,7 +1178,7 @@ html, body { overflow-anchor: none; }
     <div class="dc-note">날짜를 누르면 그날 행사가 아래에 나옵니다. 색 네모 하나가 행사 1건입니다.</div>
     <div class="ev-detail" id="dc-detail"></div>
   </div>
-  <div class="ev-today" id="ev-today" data-date="2026-12-18"></div>
+  <div class="ev-today" id="ev-today" data-date="2026-12-21"></div>
   <div class="ev-head">
     <button type="button" id="ev-prev" aria-label="이전 달">◀</button>
     <strong id="ev-title">행사 달력</strong>
@@ -1489,6 +1539,8 @@ function playYoutubeInline(videoId, element) {
   // 접수 마감일만 붉은색 '접수마감' 분류로 따로 표시 (접수 시작일은 기존 '접수일정' 회색)
   C['접수마감']='#d4605f';
   var ORDER=Object.keys(C).filter(function(n){return n!=='접수마감';}); ORDER.splice(ORDER.indexOf('접수일정')+1,0,'접수마감');
+  function lastDay(x,day){ return +x.s!==+x.t && +day===+x.t; }
+  function colorOf(x,day){ return (cat(x,day)==='접수마감'||lastDay(x,day))?C['접수마감']:(C[x.e.category]||'#718096'); }
   function cat(x,day){ if(x.e.category==='접수일정' && +day===+x.t) return '접수마감'; return x.e.category; }
   (function(){var lg=document.getElementById('ev-legend'); if(!lg) return; var sp=[].slice.call(lg.children).find(function(n){return /기타/.test(n.textContent);}); var n=document.createElement('span'); n.innerHTML='<i style="display:inline-block;width:22px;height:10px;border-radius:3px;background:#d4605f"></i>접수마감'; n.style.cssText='display:inline-flex;align-items:center;gap:6px;font-weight:700'; if(sp) lg.insertBefore(n,sp); else lg.appendChild(n);})();
   function d(t){var q=t.split('-');return new Date(+q[0],+q[1]-1,+q[2]);}
@@ -1499,7 +1551,6 @@ function playYoutubeInline(videoId, element) {
     var x={e:e,s:d(e.start),t:d(e.end||e.start)};
     x.on=function(day){
       if(day<x.s||day>x.t) return false;
-      if(e.category==='접수일정') return +day===+x.s||+day===+x.t;
       if(e.dates&&e.dates.length) return e.dates.indexOf(k(day))>=0;
       if(e.weekdays&&e.weekdays.length) return e.weekdays.indexOf(DOW[day.getDay()])>=0;
       return true;
@@ -1524,12 +1575,12 @@ function playYoutubeInline(videoId, element) {
           // 지금 선택한 날(처음엔 발행 당일) 칸만: 행사 이름을 5글자씩 보여 주고 넘치면 …
           dots.className='dc-dots dc-open';
           dayList(day).forEach(function(x){
-            var ch=document.createElement('div'); ch.className='dc-chip'; ch.style.background=C[cat(x,day)]||'#718096'; if(cat(x,day)==='접수마감') ch.style.color='#fff';
+            var ch=document.createElement('div'); ch.className='dc-chip'; ch.style.background=colorOf(x,day); if(colorOf(x,day)===C['접수마감']) ch.style.color='#fff';
             var nm=Array.from(x.e.label||x.e.title); var N=window.innerWidth<=600?4:5; ch.textContent=nm.slice(0,N).join('')+(nm.length>N?'\u2026':'');
             dots.appendChild(ch);
           });
         } else {
-          dayList(day).forEach(function(x){var i=document.createElement('i'); i.style.background=C[cat(x,day)]||'#718096'; dots.appendChild(i);});
+          dayList(day).forEach(function(x){var i=document.createElement('i'); i.style.background=colorOf(x,day); dots.appendChild(i);});
         }
         c.appendChild(dots);
         (function(dd){c.onclick=function(){var top=this.getBoundingClientRect().top; sel=dd; render(); var nc=document.querySelector('.dc-cell.sel'); if(nc) window.scrollBy({top:nc.getBoundingClientRect().top-top,left:0,behavior:'instant'});};})(new Date(day));
@@ -1547,7 +1598,7 @@ function playYoutubeInline(videoId, element) {
     list.forEach(function(x){
       var e=x.e, it=document.createElement('div'); it.className='ev-item';
       var tg=document.createElement('span'); tg.className='ev-tag'; var cg=cat(x,sel); tg.textContent=cg; tg.style.background=C[cg]||'#718096'; if(cg==='접수마감') tg.style.color='#fff'; it.appendChild(tg);
-      var t=e.title; if(cg==='접수마감') t+=' (접수 마감)'; else if(e.category==='접수일정') t+=' (접수 시작)';
+      var t=e.title; if(cg==='접수마감') t+=' (접수 마감)'; else if(e.category==='접수일정'){ if(+sel===+x.s) t+=' (접수 시작)'; else t+=' (접수 중)'; } else if(lastDay(x,sel)) t+=' (마지막 날)';
       var bb=document.createElement('b'); bb.textContent=t; it.appendChild(bb);
       var safe=''; try{var u=new URL(e.link||''); if(u.protocol==='https:'||u.protocol==='http:') safe=u.href;}catch(_){}
       if(safe){it.appendChild(document.createElement('br')); var a=document.createElement('a'); a.href=safe; a.textContent='공고 보기 클릭 →'; it.appendChild(a);}
