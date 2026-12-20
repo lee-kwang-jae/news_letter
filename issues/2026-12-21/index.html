@@ -871,6 +871,50 @@ body .section-title.orange { background: #c05621 !important; }
 .mom-issue-card h4 { color: #b83280 !important; }
 #public-news .article-card { border-left: 4px solid #553c9a !important; }
 #public-news .badge { background-color: #f3ebff !important; color: #553c9a !important; border: 1px solid #d9c8f5 !important; }
+/* ===== 디자인 정리 (2026-12-21 사용자 확정 요청): 링크 통일 · 글자 크기 4단계 · 간격 리듬 · 사진 · 목차 칩 · 맨 위로 버튼 ===== */
+/* 1. 이동 링크: 섹션 색 글씨 + 화살표, 밑줄은 마우스를 올릴 때만 */
+a[style*="font-weight: bold"] { font-weight: 700 !important; font-size: 14px !important; text-decoration: none !important; }
+a[style*="font-weight: bold"]:hover, .ev-item a:hover { text-decoration: underline !important; }
+#lawmaker a[style*="font-weight: bold"] { color: #2b6cb0 !important; }
+#local-news a[style*="font-weight: bold"] { color: #2f855a !important; }
+#public-news a[style*="font-weight: bold"] { color: #553c9a !important; }
+.ev-item a { color: #c05621 !important; font-size: 14px !important; font-weight: 700; text-decoration: none; }
+/* 2. 글자 크기 4단계: 제목 18 · 본문 16 · 보조 14 · 작은 글씨 13 */
+.article-card h3, .mom-issue-card h4 { font-size: 18px !important; }
+.summary, .flex-summary, .mom-detail, .mom-point, .sch-item, .toc ol li { font-size: 16px !important; }
+.mom-reaction, #mom-cafe > p, #public-news > p, .bj-sub, .hn-sub, .ev-item, .ev-item b { font-size: 14px !important; }
+.badge, .ev-item .ev-tag, .source, .dc-note, .ev-dow, .ev-legend span, .hn-tags, .bj-note, .bottom-nav span { font-size: 13px !important; }
+.dc-num { font-size: 14px !important; }
+@media (min-width: 601px) { .dc-chip { font-size: 13px !important; } }
+.toc ol li { font-size: 14px !important; }
+#lawmaker .schedule-card .badge { font-size: 13px !important; }
+/* 3. 연한 글씨는 한 단계 진하게 (대비 4.5:1 이상) */
+.source, .mom-reaction, .dc-note, .ev-dow, .bottom-nav span, .bj-note, .hn-tags { color: #5a6b82 !important; }
+.hn-tags .hn-hot { color: #b45309 !important; }
+/* 4. 간격 리듬: 카드 사이 16 · 섹션 사이 40 */
+.article-card, .mom-issue-card { margin: 0 0 16px !important; }
+#lawmaker .schedule-card + .article-card, .article-card:last-child, .mom-issue-card:last-child { }
+#local-news, #mom-cafe, #public-news, #event-calendar { margin-top: 40px !important; }
+.bj-box { margin: 40px 0 0 !important; }
+hr { display: none; }
+/* 5. 사진·포스터: 모서리 14px 동일 */
+.summary img, .img-box img, #lawmaker .summary a img { border-radius: 14px !important; }
+/* 6. 목차를 칩으로 줄여 첫 화면에 본문이 보이게 */
+.toc { padding: 12px 14px !important; margin-bottom: 20px !important; background: #f7fafc !important; border-left: 4px solid #2b6cb0 !important; border-radius: 14px !important; }
+.toc h3 { margin: 0 0 8px !important; font-size: 15px !important; }
+.toc ol { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 !important; margin: 0; list-style: none; counter-reset: toc; }
+.toc ol li { counter-increment: toc; margin: 0 !important; padding: 3px 10px; background: #ffffff; border: 1px solid #bee3f8; border-radius: 999px; color: #2b6cb0; line-height: 1.5; }
+.toc ol li::before { content: counter(toc) ". "; font-weight: 700; }
+/* 7. 맨 위로 버튼: 하단 페이지 이동(동그라미)과 모양을 달리한 글자 버튼 */
+.to-top { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 10px; border: 1px solid #2b6cb0; background: #ffffff; color: #2b6cb0; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.to-top:hover { background: #ebf4ff; }
+/* 대비 보정: 초록 링크·요일 색·오늘 표시·바로가기 버튼 */
+#local-news a[style*="font-weight: bold"] { color: #276749 !important; }
+.dc-cell:nth-child(7n+1) .dc-num { color: #c53030 !important; }
+.dc-cell:nth-child(7n) .dc-num { color: #2b6cb0 !important; }
+.ev-dow > *:first-child { color: #c53030 !important; } .ev-dow > *:last-child { color: #2b6cb0 !important; }
+.dc-cell.issue .dc-num span { background: #c05621 !important; }
+.hn-head:hover .hn-go, .bj-box:hover .bj-go { background: #234e52 !important; }
 /* 행간·자간 정리 (2026-12-21): 맘카페 소제목은 다른 카드 제목(h3)과 같은 행간 1.42·자간 -0.03em, 본문 3종은 요약글과 같은 자간 -0.02em */
 .mom-issue-card h4 { line-height: 1.42 !important; letter-spacing: -0.03em !important; font-weight: 700; margin-bottom: 12px !important; word-break: keep-all; }
 .mom-detail, .mom-point, .mom-reaction { letter-spacing: -0.02em; word-break: keep-all; }
@@ -902,7 +946,7 @@ body .section-title.orange { background: #c05621 !important; }
 </div>
 <!-- [고정] 지금의 하남 배너 (목차 바로 아래, 매호 유지 · 2026-11-30 사용자 요청 · 아래 style 포함 통째로 유지) -->
 <style>
-  .hn-box { margin: 0 0 28px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #319795; border-radius: 14px; overflow: hidden; }
+  .hn-box { margin: 0 0 28px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #2c7a7b; border-radius: 14px; overflow: hidden; }
   .hn-head { display: flex; align-items: center; gap: 14px; padding: 15px 18px; text-decoration: none; }
   .hn-head img { width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; display: block; }
   .hn-text { display: block; flex: 1; min-width: 0; text-align: left; line-height: 1.35; word-break: keep-all; }
@@ -915,8 +959,8 @@ body .section-title.orange { background: #c05621 !important; }
   .hn-tags { display: block; font-size: 0.74rem; color: rgba(35, 78, 82, 0.6); margin-top: 5px; letter-spacing: -0.1px; }
   .hn-tags .hn-hot { color: #b45309; font-weight: 700; }
   .hn-tags span { white-space: nowrap; }
-  .hn-go { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #319795; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #23706f; transition: background 0.15s, transform 0.15s; }
-  .hn-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #319795; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
+  .hn-go { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #2c7a7b; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #1d5f5f; transition: background 0.15s, transform 0.15s; }
+  .hn-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #2c7a7b; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
   .hn-head:hover .hn-go { background: #2c7a7b; transform: translateY(-1px); }
   .hn-head:active .hn-go { transform: translateY(2px); box-shadow: none; }
   @keyframes hn-nudge { 0%, 60%, 100% { transform: translateX(0); } 30% { transform: translateX(3px); } }
@@ -1085,7 +1129,7 @@ body .section-title.orange { background: #c05621 !important; }
 <!-- [고정] 복지 길잡이 배너 (공공기관 소식지 바로 위, 매호 유지 · 2026-11-30 사용자 요청 · 아래 style 포함 통째로 유지) -->
 <style>
   .bj-box, .bj-box * { box-sizing: border-box; }
-  .bj-box { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 34px 0 24px; padding: 18px 20px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #319795; border-radius: 14px; text-decoration: none; color: #234e52; transition: transform 0.15s; }
+  .bj-box { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 34px 0 24px; padding: 18px 20px; background: #e6fffa; border: 1px solid #a7ece3; border-left: 5px solid #2c7a7b; border-radius: 14px; text-decoration: none; color: #234e52; transition: transform 0.15s; }
   .bj-box:hover { transform: translateY(-1px); }
   .bj-text { flex: 1 1 260px; min-width: 0; text-align: left; word-break: keep-all; line-height: 1.45; }
   .bj-eyebrow { display: block; font-size: 0.78rem; font-weight: 700; color: #2c7a7b; letter-spacing: 0.2px; margin-bottom: 3px; }
@@ -1094,8 +1138,8 @@ body .section-title.orange { background: #c05621 !important; }
   .bj-sub { display: block; font-size: 0.9rem; color: #2c7a7b; margin-top: 4px; }
   .bj-sub b { color: #234e52; }
   .bj-note { display: block; font-size: 0.74rem; color: rgba(35, 78, 82, 0.55); margin-top: 6px; }
-  .bj-go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #319795; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #23706f; transition: background 0.15s; }
-  .bj-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #319795; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
+  .bj-go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; padding: 11px 14px 11px 18px; border-radius: 999px; background: #2c7a7b; color: #ffffff; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.3px; white-space: nowrap; box-shadow: 0 3px 0 #1d5f5f; transition: background 0.15s; }
+  .bj-go i { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; color: #2c7a7b; font-style: normal; font-size: 0.9rem; line-height: 1; animation: hn-nudge 1.8s ease-in-out infinite; }
   .bj-box:hover .bj-go { background: #2c7a7b; }
   @media (prefers-reduced-motion: reduce) { .bj-go i { animation: none; } }
   @media (max-width: 600px) {
@@ -1195,9 +1239,7 @@ body .section-title.orange { background: #c05621 !important; }
 
 <div class="bottom-nav" style="display: flex; flex-direction: column; align-items: center; gap: 8px; border-top: 1px solid #e2e8f0; padding-top: 25px; margin-top: 40px; margin-bottom: 20px;">
   <span style="font-size: 0.6rem; color: #a0aec0;">© 2026 우리동네 진짜일꾼 이광재</span>
-  <button onclick="scrollToTop()" title="맨위로" style="background: linear-gradient(135deg, #2b6cb0, #4299e1); color: white; border: none; width: 46px; height: 46px; border-radius: 50%; cursor: pointer; box-shadow: 0 4px 12px rgba(43,108,176,0.3); display: flex; align-items: center; justify-content: center; transition: transform 0.2s, box-shadow 0.2s;">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 11.5l7-7 7 7"/></svg>
-  </button>
+  <button class="to-top" onclick="scrollToTop()" title="맨 위로">↑ 맨 위로</button>
   
 </div>
 </div>
