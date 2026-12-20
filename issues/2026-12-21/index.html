@@ -995,6 +995,11 @@ a[style*="font-weight: bold"],.ev-item a{display:inline-flex!important;align-ite
 #event-calendar{background:var(--ui-card);border-radius:var(--ui-r);padding:18px 12px}
 /* 페이지 이동·맨 위로 */
 .to-top{min-height:48px;border-radius:999px;border:none;background:#fff;color:var(--ui-blue);padding:0 24px}
+/* 따라다니는 제목: 화면 맨 위에 딱 붙임(위 여백 0), 뒤 화면이 비치는 반투명 흰 바탕, 높이 최소(약 36px) */
+#lawmaker .section-title.fixed-title,#local-news .section-title.fixed-title,#mom-cafe .section-title.fixed-title,#public-news .section-title.fixed-title,#event-calendar .section-title.fixed-title{top:0!important;margin:0!important;padding:4px 14px!important;background:rgba(255,255,255,.80)!important;backdrop-filter:blur(10px) saturate(1.4);-webkit-backdrop-filter:blur(10px) saturate(1.4);box-shadow:0 1px 0 rgba(0,0,0,.08)!important;border-radius:0!important;font-size:16px!important;min-height:0!important}
+#lawmaker .section-title.fixed-title img,#local-news .section-title.fixed-title img,#mom-cafe .section-title.fixed-title img,#public-news .section-title.fixed-title img,#event-calendar .section-title.fixed-title img{width:26px!important;height:26px!important}
+#lawmaker .section-title.fixed-title::before,#local-news .section-title.fixed-title::before,#mom-cafe .section-title.fixed-title::before,#public-news .section-title.fixed-title::before,#event-calendar .section-title.fixed-title::before{display:none!important}
+#lawmaker .section-title.fixed-title::after,#local-news .section-title.fixed-title::after,#mom-cafe .section-title.fixed-title::after,#public-news .section-title.fixed-title::after,#event-calendar .section-title.fixed-title::after{left:0!important;right:0!important;height:2px!important}
 </style>
 <link rel="stylesheet" href="../../assets/pager.css">
 <meta name="newsletter-root" content="../../">
