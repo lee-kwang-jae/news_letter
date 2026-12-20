@@ -595,6 +595,12 @@
             margin: 0 !important;
             animation: slideDownHeader 0.25s ease-out;
         }
+        /* 따라다니는 제목은 휴대폰·컴퓨터 모두 화면 가로를 꽉 채움 (2026-12-21) */
+        .fixed-title { left: 0 !important; transform: none !important; width: 100% !important; max-width: none !important; border-radius: 0 0 16px 16px !important; animation: slideDownFull 0.25s ease-out !important; }
+        /* 따라다니는 제목은 얇게(약 40px): 화면을 덜 가리되 글씨는 17px 굵게 유지 */
+        .fixed-title { padding: 5px 16px !important; font-size: 17px !important; line-height: 1.2 !important; display: flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; }
+        .fixed-title img { width: 30px !important; height: 30px !important; }
+        @keyframes slideDownFull { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
         @keyframes slideDownHeader {
             from { transform: translate(-50%, -100%); opacity: 0; }
             to { transform: translate(-50%, 0); opacity: 1; }
@@ -915,9 +921,80 @@ hr { display: none; }
 .ev-dow > *:first-child { color: #c53030 !important; } .ev-dow > *:last-child { color: #2b6cb0 !important; }
 .dc-cell.issue .dc-num span { background: #c05621 !important; }
 .hn-head:hover .hn-go, .bj-box:hover .bj-go { background: #234e52 !important; }
+/* 섹션 사이 구분 표시 (2026-12-21): 가는 선 + 가운데 섹션 색 점 3개. 첫 섹션(이광재) 앞에는 없음 */
+#local-news, #mom-cafe, #public-news, #event-calendar { position: relative; margin-top: 56px !important; padding-top: 34px; }
+#local-news::before, #mom-cafe::before, #public-news::before, #event-calendar::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 12px; background: linear-gradient(#e2e8f0, #e2e8f0) center / 100% 1px no-repeat; }
+#local-news::after, #mom-cafe::after, #public-news::after, #event-calendar::after { content: "● ● ●"; position: absolute; top: -9px; left: 50%; transform: translateX(-50%); padding: 0 14px; background: #fff; font-size: 11px; letter-spacing: 3px; line-height: 20px; }
+#local-news::after { color: #2f855a; } #mom-cafe::after { color: #b83280; } #public-news::after { color: #553c9a; } #event-calendar::after { color: #c05621; }
 /* 행간·자간 정리 (2026-12-21): 맘카페 소제목은 다른 카드 제목(h3)과 같은 행간 1.42·자간 -0.03em, 본문 3종은 요약글과 같은 자간 -0.02em */
 .mom-issue-card h4 { line-height: 1.42 !important; letter-spacing: -0.03em !important; font-weight: 700; margin-bottom: 12px !important; word-break: keep-all; }
 .mom-detail, .mom-point, .mom-reaction { letter-spacing: -0.02em; word-break: keep-all; }
+</style>
+<style>
+/* ===== One UI 스타일 (2026-12-21 사용자 확정, 이 호부터 기본 디자인) =====
+ 원칙: 1) 회색 바탕 + 흰색 큰 둥근 카드(28px), 테두리·그림자 없음  2) 강조색은 파랑 하나, 섹션 구분은 색 대신 '큰 제목 + 여백'
+ 3) 큰 제목 / 작은 보조글 위계, 본문 17px·행간 1.7  4) 터치 영역 48px 이상, 알약 버튼  5) 카드 안 요약 상자 제거(이중 상자 없음) */
+:root{--ui-blue:#3e91ff;--ui-ink:#111;--ui-sub:#6b7280;--ui-bg:#f2f3f5;--ui-card:#fff;--ui-r:28px}
+html,body{background:var(--ui-bg)!important}
+body{font-size:17px!important;color:var(--ui-ink)}
+.container{background:transparent!important;border:none!important;box-shadow:none!important;padding:0 14px 40px!important;max-width:720px}
+/* 섹션 제목: 색 띠 대신 큰 글씨 + 파란 점 */
+body .section-title,body .section-title.blue,body .section-title.green,body .section-title.purple,body .section-title.orange,body .section-title.pink{background:transparent!important;color:var(--ui-ink)!important;border:none!important;box-shadow:none!important;text-align:left!important;font-size:26px!important;font-weight:800!important;letter-spacing:-0.04em;padding:6px 6px 0!important;margin:44px 0 14px!important;font-family:'Pretendard Variable','Pretendard',sans-serif!important}
+body .section-title::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ui-blue);margin-right:10px;vertical-align:middle;position:relative;top:-2px}
+.section-title .brand-script{font-size:1.3em!important}
+/* 따라다니는 고정 제목: 바탕을 흰색으로 채우고 아래 그림자로 본문과 분리 */
+body .section-title.fixed-title{background:rgba(255,255,255,.97)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 6px 20px rgba(0,0,0,.14)!important;border-radius:0 0 22px 22px!important;padding:6px 18px!important;text-align:left!important;font-size:17px!important;line-height:1.2!important;display:flex!important;align-items:center!important;gap:8px!important;margin:0!important}
+body .section-title.fixed-title img{width:30px!important;height:30px!important}
+body .section-title.fixed-title::before{display:none}
+body .section-title.fixed-title::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;border-radius:3px;background:var(--ui-blue)}
+body .section-title.fixed-title{left:0!important;transform:none!important;width:100%!important;max-width:none!important;border-radius:0 0 22px 22px!important;animation:slideDownFull .25s ease-out!important}
+@keyframes slideDownFull{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+/* 섹션 구분 (One UI 시안 기준): 번호 라벨 + 섹션별 색 점 + 짧은 색 밑줄, 섹션 사이 넓은 여백 */
+#lawmaker .section-title,#local-news .section-title,#mom-cafe .section-title,#public-news .section-title,#event-calendar .section-title{position:relative;padding-top:30px!important;margin-top:56px!important}
+#lawmaker .section-title{margin-top:28px!important}
+.section-title::after{content:"";display:block;width:36px;height:4px;border-radius:4px;background:var(--sc,#3e91ff);margin-top:10px}
+.section-title::before{background:var(--sc,#3e91ff)!important}
+.section-title .sec-no,.section-title{--x:0}
+#lawmaker .section-title{--sc:#3e91ff}#local-news .section-title{--sc:#2fbf71}#mom-cafe .section-title{--sc:#f06292}#public-news .section-title{--sc:#8a63e8}#event-calendar .section-title{--sc:#ff8a3d}
+#lawmaker .section-title::before,#local-news .section-title::before,#mom-cafe .section-title::before,#public-news .section-title::before,#event-calendar .section-title::before{position:absolute!important;left:6px;top:8px!important;margin:0!important;width:auto!important;height:auto!important;border-radius:0!important;background:none!important;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--sc)!important}
+#lawmaker .section-title::before{content:"1 / 5"}#local-news .section-title::before{content:"2 / 5"}#mom-cafe .section-title::before{content:"3 / 5"}#public-news .section-title::before{content:"4 / 5"}#event-calendar .section-title::before{content:"5 / 5"}
+body .section-title.fixed-title{padding-top:6px!important;margin-top:0!important}
+body .section-title.fixed-title::before{display:none!important}
+body .section-title.fixed-title::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;width:auto;margin:0;background:var(--sc,#3e91ff)}
+/* 실제 뉴스레터의 점 3개 구분선은 이 시안에서는 번호 라벨로 대체 */
+#local-news::before,#local-news::after,#mom-cafe::before,#mom-cafe::after,#public-news::before,#public-news::after,#event-calendar::before,#event-calendar::after{display:none!important;content:none!important}
+#local-news,#mom-cafe,#public-news,#event-calendar{padding-top:0!important;margin-top:0!important}
+/* 카드 */
+#lawmaker .article-card:not(.schedule-card),#local-news .article-card,#public-news .article-card,#mom-cafe .article-card,.mom-issue-card{background:var(--ui-card)!important;border:none!important;border-radius:var(--ui-r)!important;box-shadow:none!important;padding:24px 22px!important;margin:0 0 12px!important}
+.article-card:hover,.mom-issue-card:hover{transform:none!important;box-shadow:none!important}
+#lawmaker .summary,#local-news .summary,#public-news .summary,#public-news .flex-summary,.mom-point{background:transparent!important;border:none!important;padding:0!important;border-left:none!important;color:#222!important;line-height:1.7!important}
+.article-card h3,.mom-issue-card h4{font-size:20px!important;line-height:1.38!important;font-weight:800!important;color:var(--ui-ink)!important;letter-spacing:-0.04em!important;margin:10px 0 12px!important}
+.mom-point{font-weight:500;font-size:16px!important;background:#f2f7ff!important;border-radius:16px!important;padding:14px 16px!important;color:#1c3d6e!important}
+.mom-reaction{color:var(--ui-sub)!important;font-style:normal!important}
+/* 배지는 작은 알약 칩, 파랑 하나 */
+body .badge,body .badge.badge-field,body .badge.badge-press,#public-news .badge{background:#eaf3ff!important;color:#1f6fe0!important;border:none!important;border-radius:999px!important;padding:5px 12px!important;font-size:13px!important;font-weight:700!important}
+/* 출처·링크 */
+.source{color:var(--ui-sub)!important;font-size:13px!important;margin-top:12px!important}
+a[style*="font-weight: bold"],.ev-item a{display:inline-flex!important;align-items:center;min-height:44px;color:var(--ui-blue)!important;font-size:15px!important;font-weight:700!important;text-decoration:none!important}
+/* 의원님 일정: 노랑 카드 유지, 모서리·여백만 One UI */
+#lawmaker .article-card.schedule-card{background:#fff6d6!important;border:none!important;border-left:none!important;border-radius:var(--ui-r)!important;color:#3b2f05}
+#lawmaker .article-card.schedule-card{border-left:0!important}
+#lawmaker .schedule-card .badge{background:#ffb300!important;color:#fff!important}
+/* 목차: 가로 스크롤 없는 칩 */
+.toc{background:var(--ui-card)!important;border:none!important;border-radius:var(--ui-r)!important;padding:18px 18px 16px!important}
+.toc h3{font-size:15px!important;color:var(--ui-sub)!important}
+.toc ol li{background:#f2f3f5!important;border:none!important;color:#222!important;padding:8px 14px!important;font-size:15px!important}
+.toc ol li::before{color:var(--ui-blue)}
+/* 두 배너: 흰 카드 + 파란 알약 버튼 하나 */
+.hn-box,.bj-box{background:var(--ui-card)!important;border:none!important;border-radius:var(--ui-r)!important;margin:16px 0 0!important}
+.hn-box .hn-title,.hn-box .hn-title b,.bj-title{color:var(--ui-ink)!important}
+.hn-sub,.hn-sub b,.bj-sub,.bj-sub b,.bj-eyebrow{color:var(--ui-sub)!important}
+.hn-go,.bj-go{background:var(--ui-blue)!important;box-shadow:none!important;min-height:48px;font-size:16px!important}
+.hn-go i,.bj-go i{color:var(--ui-blue)!important}
+/* 달력: 카드 안으로 */
+#event-calendar{background:var(--ui-card);border-radius:var(--ui-r);padding:18px 12px}
+/* 페이지 이동·맨 위로 */
+.to-top{min-height:48px;border-radius:999px;border:none;background:#fff;color:var(--ui-blue);padding:0 24px}
 </style>
 <link rel="stylesheet" href="assets/pager.css">
 <meta name="newsletter-root" content="./">
