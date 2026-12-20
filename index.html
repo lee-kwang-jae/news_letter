@@ -871,6 +871,9 @@ body .section-title.orange { background: #c05621 !important; }
 .mom-issue-card h4 { color: #b83280 !important; }
 #public-news .article-card { border-left: 4px solid #553c9a !important; }
 #public-news .badge { background-color: #f3ebff !important; color: #553c9a !important; border: 1px solid #d9c8f5 !important; }
+/* 행간·자간 정리 (2026-12-21): 맘카페 소제목은 다른 카드 제목(h3)과 같은 행간 1.42·자간 -0.03em, 본문 3종은 요약글과 같은 자간 -0.02em */
+.mom-issue-card h4 { line-height: 1.42 !important; letter-spacing: -0.03em !important; font-weight: 700; margin-bottom: 12px !important; word-break: keep-all; }
+.mom-detail, .mom-point, .mom-reaction { letter-spacing: -0.02em; word-break: keep-all; }
 </style>
 <link rel="stylesheet" href="assets/pager.css">
 <meta name="newsletter-root" content="./">
