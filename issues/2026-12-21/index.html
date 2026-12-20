@@ -1017,6 +1017,12 @@ a[style*="font-weight: bold"],.ev-item a{display:inline-flex!important;align-ite
 /* 달력 색 네모칸 세로폭 50% (2026-12-21 사용자 요청) */
 .dc-dots i{height:5px!important}
 @media (max-width:600px){.dc-dots i{height:4.5px!important}}
+/* 따라다니는 제목: 사진 크기·세로폭을 12월 18일 호와 같게 (2026-12-21 사용자 요청, 디자인은 그대로) */
+#lawmaker .section-title.fixed-title img,#local-news .section-title.fixed-title img,#mom-cafe .section-title.fixed-title img,#public-news .section-title.fixed-title img,#event-calendar .section-title.fixed-title img{width:48px!important;height:48px!important}
+#lawmaker .section-title.fixed-title,#local-news .section-title.fixed-title,#mom-cafe .section-title.fixed-title,#public-news .section-title.fixed-title,#event-calendar .section-title.fixed-title{min-height:61.6px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important}
+/* 따라다니는 제목 글자 크기를 12월 18일 호와 같게 (2026-12-21 사용자 요청) */
+#lawmaker .section-title.fixed-title,#local-news .section-title.fixed-title,#mom-cafe .section-title.fixed-title,#public-news .section-title.fixed-title,#event-calendar .section-title.fixed-title{font-size:1.33rem!important}
+@media (max-width:600px){#lawmaker .section-title.fixed-title,#local-news .section-title.fixed-title,#mom-cafe .section-title.fixed-title,#public-news .section-title.fixed-title,#event-calendar .section-title.fixed-title{font-size:1.22rem!important}}
 </style>
 <link rel="stylesheet" href="../../assets/pager.css">
 <meta name="newsletter-root" content="../../">
