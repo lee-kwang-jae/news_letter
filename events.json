@@ -1019,6 +1019,53 @@
       "issue": "하남시보건소"
     },
     {
+      "id": "lkj-sched-1222-1",
+      "category": "행사",
+      "title": "이광재 의원, 경기도 재정혁신TF회의",
+      "label": "재정혁신TF회의",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "issue": "106호 의원님 일정"
+    },
+    {
+      "id": "lkj-sched-1222-2",
+      "category": "행사",
+      "title": "이광재 의원, 국회 의원총회 및 본회의",
+      "label": "의원총회·본회의",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "issue": "106호 의원님 일정"
+    },
+    {
+      "id": "lkj-sched-1222-3",
+      "category": "행사",
+      "title": "이광재 의원, 하남시 학교운영위원협의회 문화의밤",
+      "label": "학교운영위 문화의밤",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "issue": "106호 의원님 일정"
+    },
+    {
+      "id": "lkj-sched-1222-4",
+      "category": "행사",
+      "title": "이광재 의원, 하남시 농협 조합장 간담회",
+      "label": "농협 조합장 간담회",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "issue": "106호 의원님 일정"
+    },
+    {
+      "id": "folk-reboot-7080-1223",
+      "category": "공연.전시",
+      "title": "포크 콘서트 '리부트 7080' (동물원·해바라기)",
+      "label": "리부트 7080 콘서트",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "place": "하남문화예술회관 대극장",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363745807",
+      "issue": "106호 하남 지역 주요 뉴스"
+    },
+    {
       "id": "yearend-concert",
       "category": "공연.전시",
       "title": "2026 송년음악회 vol.2 〈가장 완벽한 엔딩〉",
@@ -1041,6 +1088,17 @@
       "place": "하남시어린이영어도서관 1층 안내데스크에서 접수 및 에코백 수령",
       "link": "https://www.hanamlib.go.kr/englib/selectBbsNttView.do?key=1703&bbsNo=242&nttNo=90223",
       "issue": "하남시립도서관"
+    },
+    {
+      "id": "uijeong-bogo-1230",
+      "category": "행사",
+      "title": "의정보고회 '하남시민께 보고드립니다' (이광재 의원)",
+      "label": "의정보고회",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "사전행사 18:30 · 본행사 19:00~20:30",
+      "place": "하남농협 신용본점 컨벤션센터 6층 (하남시 덕풍서로 84)",
+      "issue": "106호 공지사항"
     },
     {
       "id": "holt-winter-special-class",
@@ -1113,6 +1171,34 @@
       "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193",
       "issue": "하남시립도서관",
       "signup": "12.16(수) 10시부터 홈페이지 접수"
+    },
+    {
+      "id": "brs-0107-connect",
+      "category": "교육",
+      "title": "배민라이더스쿨 [이론+실습] 배민커넥트 A to Z",
+      "label": "배민커넥트 A to Z",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "13:30 ~ 17:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-07"
+    },
+    {
+      "id": "brs-0107-ebike",
+      "category": "교육",
+      "title": "배민라이더스쿨 [이론+실습] 전기자전거 배달입문 교육",
+      "label": "전기자전거 입문",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "13:30 ~ 17:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-07"
     },
     {
       "id": "lib-dilib-ai-music",
@@ -1271,6 +1357,20 @@
       "signup": "12.21(월) 10시부터 홈페이지 선착순"
     },
     {
+      "id": "brs-0119-slip",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 슬립사고 예방교육 (오토바이 1년 이상 경력)",
+      "label": "슬립사고 예방",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "09:30 ~ 13:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-19"
+    },
+    {
       "id": "lib-nalib-econ-winter",
       "category": "교육",
       "title": "나룰도서관 2027 겨울방학 독서교실 '경제문해력' (세상 속 경제이야기 · 신나는 경제탐험, 각 4회)",
@@ -1309,6 +1409,20 @@
       "signup": "12.21(월) 10시부터 홈페이지 선착순"
     },
     {
+      "id": "brs-0120-road",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 노면제어와 시선판단 (오토바이 5년 이상 경력)",
+      "label": "노면제어·시선",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-20"
+    },
+    {
       "id": "lib-englib-lifetheater",
       "category": "교육",
       "title": "어린이영어도서관 내가 주인공! 생활영어 극장 (예비초 4~6학년 12명, 총 4회)",
@@ -1324,6 +1438,34 @@
       "link": "https://www.hanamlib.go.kr/englib/selectBbsNttView.do?key=1703&bbsNo=242&nttNo=90224",
       "issue": "하남시립도서관",
       "signup": "12.21~12.23 홈페이지 신청(추첨)"
+    },
+    {
+      "id": "brs-0121-moto1",
+      "category": "교육",
+      "title": "배민라이더스쿨 [국토부 지정 실습교육] 오토바이 배달입문 I (무료)",
+      "label": "오토바이 입문 I",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-21"
+    },
+    {
+      "id": "brs-0121-brake",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 브레이크 A to Z (오토바이 1년 이상 경력)",
+      "label": "브레이크 A to Z",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "09:30 ~ 13:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-21"
     },
     {
       "id": "lib-dulib-musicfairy",
@@ -1362,6 +1504,34 @@
       "link": "https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&bbsNo=230&nttNo=90191",
       "issue": "하남시립도서관",
       "signup": "12.21(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "brs-0127-season",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 시즌별 라이딩 정복 (오토바이 5년 이상 경력)",
+      "label": "시즌별 라이딩",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-27"
+    },
+    {
+      "id": "brs-0128-moto2",
+      "category": "교육",
+      "title": "배민라이더스쿨 [국토부 지정 실습교육] 오토바이 배달입문 II 상생 (무료)",
+      "label": "오토바이 입문 II",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-28"
     },
     {
       "id": "kbs-newyear-concert-2027",

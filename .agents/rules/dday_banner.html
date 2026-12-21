@@ -1,0 +1,14 @@
+<!-- [의정보고회 D-day 배너] 2026-12-23~12-30 호에만, 목차(`<div class="toc">`) 바로 위(2026-12-22 사용자 지시: 목차와 자리 바꿈). {D}를 숫자로(12-23 → 7 … 12-29 → 1), 12-30 당일은 'D-DAY'. 12-31 호부터 통째로 삭제. -->
+<style>
+  .dd-box { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 13px 16px 13px 14px; background: #e8f2ff; border: 1px solid #c6ddfb; border-left: 8px solid #f59f00; border-radius: 12px; color: #2a5a9e; line-height: 1.35; word-break: keep-all; }
+  .dd-tag { flex-shrink: 0; padding: 3px 11px; border-radius: 999px; background: #ffd43b; color: #3b2f05; box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.35); animation: dd-pop 2.4s ease-in-out infinite; font-size: 1.05rem; font-weight: 900; letter-spacing: -0.3px; }
+  .dd-text { flex: 1; min-width: 0; font-size: 0.78rem; }
+  .dd-text b { color: #1b4a8f; font-size: 1.3rem; font-weight: 800; letter-spacing: -0.5px; display: block; line-height: 1.25; }
+  @keyframes dd-pop { 0%, 70%, 100% { transform: scale(1); } 80% { transform: scale(1.18); } 90% { transform: scale(0.98); } }
+  @media (prefers-reduced-motion: reduce) { .dd-tag { animation: none; } }
+  @media (max-width: 600px) { .dd-box { flex-wrap: wrap; gap: 4px 10px; padding: 12px 14px 12px 12px; } }
+</style>
+<div class="dd-box" id="dday-banner">
+  <span class="dd-tag">D-{D}</span>
+  <span class="dd-text"><b>이광재 의원 의정보고회</b> 12월 30일(수) 18:30 · 하남농협 신용본점 6층</span>
+</div>
