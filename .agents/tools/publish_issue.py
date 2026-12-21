@@ -78,7 +78,9 @@ def inject(html, up, voice):
         html = html.replace("<!-- 목차 -->", '<!-- VOICE:START -->\n<div id="voice-box" hidden></div>\n<!-- VOICE:END -->\n<!-- 목차 -->', 1)
     block = ('<!-- PAGER:START -->\n<nav id="pager" class="pager" aria-label="지난 뉴스레터"></nav>\n'
              f'<script src="{up}assets/pager.js" defer></script>\n'
-             + (f'<script src="{up}assets/voice.js" defer></script>\n' if voice else "") + '<!-- PAGER:END -->\n')
+             + (f'<script src="{up}assets/voice.js" defer></script>\n' if voice else "")
+             + (f'<script src="{up}assets/popup.js" defer></script>\n' if voice and (ROOT / "assets" / "popup.js").exists() else "")
+             + '<!-- PAGER:END -->\n')
     i = html.rfind("<script data-goatcounter")
     return html[:i] + block + html[i:]
 
