@@ -609,6 +609,30 @@
       "issue": "하남시보건소"
     },
     {
+      "id": "youth-participation-25th-signup",
+      "category": "접수일정",
+      "title": "2027년 제25기 하남시청소년참여위원회 위원 모집 (9~24세 청소년)",
+      "label": "청소년참여위원",
+      "start": "2026-12-07",
+      "end": "2026-12-28",
+      "time": "12.7(월) ~ 12.28(월) · 면접 1.8(금)~1.9(토) 택1 · 결과발표 1.12(화) 17:00",
+      "place": "온라인 신청서 (학교장 추천은 추천서 이메일 별도 제출) · 문의 하남시청소년수련관 031-760-5823",
+      "link": "https://blog.naver.com/hanam_story/224526391863",
+      "issue": "하남스토리"
+    },
+    {
+      "id": "gg-youth-committee-25",
+      "category": "접수일정",
+      "title": "2027년 제25기 하남시청소년참여위원회 위원 모집 (9~24세 20명)",
+      "label": "청소년위원 모집",
+      "start": "2026-12-07",
+      "end": "2026-12-28",
+      "time": "12.28(월) 마감 · 면접 2027.1.8(금)~9(토) 택1 · 결과 1.12(화)",
+      "place": "온라인 신청서(학교장 추천·공개모집) · 문의 031-760-5823",
+      "link": "https://blog.naver.com/hanam_story/224526391863",
+      "issue": "107호 공공기관 소식지"
+    },
+    {
       "id": "hanam-ceramic-29th-exhibition",
       "category": "공연.전시",
       "title": "제29회 하남도예가 협회전",
@@ -1066,6 +1090,18 @@
       "issue": "106호 하남 지역 주요 뉴스"
     },
     {
+      "id": "hedu-scholar-docs-1224",
+      "category": "접수일정",
+      "title": "하남교육재단 2026년 하반기 장학생 서약서·지급신청서 제출 (선정자, hncsf@hanmail.net)",
+      "label": "장학생 서류 제출",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "time": "12.24(목)까지 이메일 제출 · 장학금 지급 12.29(화) 예정",
+      "place": "이메일 제출 · 문의 031-792-1661",
+      "link": "https://www.hedu.or.kr/infoCenter/notice/view.asp?seqno=170",
+      "issue": "107호 공공기관 소식지"
+    },
+    {
       "id": "yearend-concert",
       "category": "공연.전시",
       "title": "2026 송년음악회 vol.2 〈가장 완벽한 엔딩〉",
@@ -1076,6 +1112,30 @@
       "place": "하남문화예술회관 대극장(검단홀) · 예매 NOL 티켓 · 문의 031-790-7979",
       "link": "https://www.hnart.or.kr/artcenter/showView.do?key=183&programId=artcenter&shNo=3491&cal=1",
       "issue": "74·75호"
+    },
+    {
+      "id": "asset-mgmt-school-signup",
+      "category": "접수일정",
+      "title": "자산관리학교 학습자 모집 (은퇴 전후 40대 이상 중장년 30명)",
+      "label": "자산관리학교",
+      "start": "2026-12-28",
+      "end": "2027-01-12",
+      "time": "12.28(월) 09:00 ~ 1.12(화) 23:30 · 선착순",
+      "place": "하남시평생학습포털(hanam.gseek.kr) 온라인 신청 · 강의장소 하남시평생학습관 2층 강당",
+      "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1950",
+      "issue": "평생학습포털"
+    },
+    {
+      "id": "lll-asset-school-signup",
+      "category": "접수일정",
+      "title": "하남시평생학습포털 자산관리학교 학습자 모집 (40대 이상 중장년 30명, 선착순)",
+      "label": "자산관리학교 접수",
+      "start": "2026-12-28",
+      "end": "2027-01-12",
+      "time": "12.28(월) 09:00 ~ 1.12(화) 23:30 · 선착순",
+      "place": "하남시평생학습포털 온라인 신청 · 강의장소 하남시평생학습관 2층 강당",
+      "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1950&categoryNo=0&parentCategoryNo=0",
+      "issue": "107호 공공기관 소식지"
     },
     {
       "id": "lib-englib-opening",
