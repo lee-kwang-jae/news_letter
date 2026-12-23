@@ -3,6 +3,9 @@
   var root=(document.querySelector('meta[name=newsletter-root]')||{}).content||'./';
   var onRoot=(root==='./');
   fetch(root+'issues.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(list){
+    // 예전 공유 링크(?호수)는 해당 호로 보낸다
+    var q=onRoot && location.search.match(/^\?(\d+)$/);
+    if(q){ for(var k=1;k<list.length;k++){ if(list[k].no===+q[1]){ location.replace(root+'issues/'+list[k].date+'/'); return; } } }
     var p=location.pathname, cur=0;
     var m=p.match(/issues\/(\d{4}-\d\d-\d\d)/);
     if(m){ list.forEach(function(x,i){ if(x.date===m[1]) cur=i; }); }

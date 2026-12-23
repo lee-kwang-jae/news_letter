@@ -2,13 +2,15 @@
 
 사용: python -I .agents/tools/publish_issue.py --start <작업폴더>   (새 호 작업폴더 만들기, 예: scratch/work)
       python -I .agents/tools/publish_issue.py <작업폴더>            (발행 준비)
+      python -I .agents/tools/publish_issue.py --stubs               (호별 고정 주소만 다시 생성)
   작업폴더 = index.html (예전 양식 그대로, images/ 상대경로, 달력 build_calendar.py 반영 완료) + images/
 처리:
   1) 이미지 최적화(JPG 가로 1200px·품질 82) 후 issues/YYYY-MM-DD/ 에 저장 — 공통 자산은 assets/ 1벌
   2) mp4 는 보관하지 않음 (포스터 + 유튜브 링크로 대체)
   3) issues.json 갱신(같은 날짜는 덮어씀), 루트 index.html = 최신 호
   4) 사이트 용량이 한도(1GB)의 80% 넘으면 가장 오래된 호부터 삭제 (최신 호 제외)
-  5) git add/commit/push 는 하지 않음 — 호출한 쪽에서 한다
+  5) 호별 고정 주소 <호수>/index.html 생성 (공유 링크용, 그 호의 미리보기 태그만 담고 본문으로 이동)
+  6) git add/commit/push 는 하지 않음 — 호출한 쪽에서 한다
 """
 import json, re, shutil, sys
 from pathlib import Path
@@ -44,7 +46,7 @@ def rewrite(html, date, no, root):
     html = re.sub(r'(src|poster)="images/', rf'\1="{imgbase}', html)
     html = re.sub(r"https://lee-kwang-jae\.github\.io/news_letter(?:_0\d)?/images/",
                   f"{BASE}issues/{date}/images/", html)
-    page = f"{BASE}?{no}" if root else f"{BASE}issues/{date}/"
+    page = f"{BASE}{no}/" if root else f"{BASE}issues/{date}/"
     html = re.sub(r'(<meta property="og:url" content=")[^"]*"', rf'\g<1>{page}"', html)
     return html.replace('<a href="index.html"', f'<a href="{up or "./"}"')
 
@@ -107,11 +109,51 @@ def start(work):
     print(f"작업폴더 준비: {work} (index.html 은 전 호 내용 — 새 호 내용으로 교체)")
 
 
+STUB = """<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{head}
+<script>
+(function(){{
+  var go=function(u){{ location.replace(u+location.search+location.hash); }};
+  fetch('../issues.json',{{cache:'no-cache'}}).then(function(r){{return r.json()}})
+    .then(function(l){{ go(l[0].no==={no}?'../':'../issues/{date}/'); }})
+    .catch(function(){{ go('../issues/{date}/'); }});
+}})();
+</script>
+</head>
+<body>
+<p><a href="../issues/{date}/">우리동네 하남소식 {no}호 보기</a></p>
+</body>
+</html>
+"""
+
+
+def stubs(issues):
+    """호별 고정 주소 <호수>/ : 미리보기 로봇은 그 호의 태그를 읽고, 사람은 본문으로 이동한다.
+    (GitHub Pages 는 ?호수 를 무시해 지난 링크에도 최신 호가 나왔다 — 2026-12-23)"""
+    keep = {str(i["no"]) for i in issues}
+    for d in ROOT.iterdir():
+        if d.is_dir() and d.name.isdigit() and d.name not in keep:
+            shutil.rmtree(d)
+    for i in issues:
+        no, date = i["no"], i["date"]
+        html = (ROOT / "issues" / date / "index.html").read_text(encoding="utf-8")
+        head = re.findall(r'<title>.*?</title>|<meta (?:property="og:|name="twitter:|name="description")[^>]*>|<link rel="image_src"[^>]*>', html[:html.index("</head>")], re.S)
+        head = re.sub(r'(<meta property="og:url" content=")[^"]*"', rf'\g<1>{BASE}{no}/"', "\n".join(head))
+        (ROOT / str(no)).mkdir(exist_ok=True)
+        (ROOT / str(no) / "index.html").write_text(STUB.format(head=head, no=no, date=date), encoding="utf-8")
+
+
 def size(p):
     return sum(f.stat().st_size for f in p.rglob("*") if f.is_file())
 
 
 def main():
+    if sys.argv[1] == "--stubs":
+        return stubs(json.loads((ROOT / "issues.json").read_text(encoding="utf-8")))
     if sys.argv[1] == "--start":
         return start(sys.argv[2])
     work = Path(sys.argv[1]).resolve()
@@ -152,6 +194,8 @@ def main():
         print(f"용량 정리: {old['no']}호 {old['date']} 삭제")
         shutil.rmtree(ROOT / "issues" / old["date"], ignore_errors=True)
     idx.write_text(json.dumps(issues, ensure_ascii=False, indent=1), encoding="utf-8")
+    stubs(issues)
+    print(f"공유 링크: {BASE}{top['no']}/")
     print(f"발행 준비 완료: {no}호 {date} · 호 {len(issues)}개 · 게시 용량 {pub()/1e6:.1f}MB (기준 {cap/1e6:.0f}MB)")
 
 if __name__ == "__main__":
