@@ -1166,18 +1166,6 @@
       "issue": "109호 (사용자 제공)"
     },
     {
-      "id": "asset-mgmt-school-signup",
-      "category": "접수일정",
-      "title": "자산관리학교 학습자 모집 (은퇴 전후 40대 이상 중장년 30명)",
-      "label": "자산관리학교",
-      "start": "2026-12-28",
-      "end": "2027-01-12",
-      "time": "12.28(월) 09:00 ~ 1.12(화) 23:30 · 선착순",
-      "place": "하남시평생학습포털(hanam.gseek.kr) 온라인 신청 · 강의장소 하남시평생학습관 2층 강당",
-      "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1950",
-      "issue": "평생학습포털"
-    },
-    {
       "id": "lll-asset-school-signup",
       "category": "접수일정",
       "title": "하남시평생학습포털 자산관리학교 학습자 모집 (40대 이상 중장년 30명, 선착순)",
@@ -1186,7 +1174,7 @@
       "end": "2027-01-12",
       "time": "12.28(월) 09:00 ~ 1.12(화) 23:30 · 선착순",
       "place": "하남시평생학습포털 온라인 신청 · 강의장소 하남시평생학습관 2층 강당",
-      "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1950&categoryNo=0&parentCategoryNo=0",
+      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_sn=67386&s_sbjct_cycl_sn=1",
       "issue": "107호 공공기관 소식지"
     },
     {
@@ -1235,6 +1223,18 @@
       "place": "하남시 세미도서관",
       "link": "https://www.hanamlib.go.kr/selib/selectBbsNttView.do?key=457&bbsNo=84&nttNo=90233&integrDeptCode=selib",
       "issue": "세미도서관"
+    },
+    {
+      "id": "lib-nalib-bookclub-2027-signup",
+      "category": "접수일정",
+      "title": "2027년 나룰도서관 독서동아리 모집 (정회원 5인 이상)",
+      "label": "독서동아리 모집",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "time": "1.4(월) ~ 1.29(금) · 방문 신청 또는 담당자 메일 접수",
+      "place": "나룰도서관 · 문의 031-5182-1047",
+      "link": "https://www.hanamlib.go.kr/nalib/selectBbsNttView.do?key=76&bbsNo=6&nttNo=90235",
+      "issue": "하남시립도서관"
     },
     {
       "id": "holt-winter-special-class",
@@ -1388,6 +1388,24 @@
       "signup": "12.16(수) 10시부터 홈페이지 접수"
     },
     {
+      "id": "lib-nalib-film-2027-01",
+      "category": "행사",
+      "title": "나룰도서관 1월 토요일 영화상영 (1.9 트랜스포머 원 · 1.16 찰리와 초콜릿 공장 · 1.23 번개맨: 더 비기닝 · 1.30 박물관이 살아있다!)",
+      "label": "나룰도서관 영화상영",
+      "start": "2027-01-09",
+      "end": "2027-01-30",
+      "dates": [
+        "2027-01-09",
+        "2027-01-16",
+        "2027-01-23",
+        "2027-01-30"
+      ],
+      "time": "토 15:00 · 선착순 입장",
+      "place": "나룰도서관 도서관극장 B1층",
+      "link": "https://www.hanamlib.go.kr/nalib/selectBbsNttView.do?key=76&bbsNo=6&nttNo=90245",
+      "issue": "하남시립도서관"
+    },
+    {
       "id": "wilib-jan-hanshin-ai-coding",
       "category": "교육",
       "title": "위례도서관 2027 한신대학교 디지털 새싹 'AI 과학코딩 — 호기심 많은 과학자의 바이브 여행' (예비초6~중학생, 2회)",
@@ -1472,6 +1490,28 @@
       "issue": "하남시보건소",
       "signup": "12.21(월) 09:00~12.31(목) 18:00 선착순, 링크·QR 신청서 제출 (관내 초등 2~6학년)",
       "signup_end": "2026-12-31"
+    },
+    {
+      "id": "lll-asset-school-2027",
+      "category": "교육",
+      "title": "자산관리학교 (은퇴금융 심화교육, 40대 이상 30명, 무료)",
+      "label": "자산관리학교",
+      "start": "2027-01-13",
+      "end": "2027-02-24",
+      "dates": [
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-10",
+        "2027-02-17",
+        "2027-02-24"
+      ],
+      "time": "매주 수 10:00~12:00 (6회)",
+      "place": "하남시평생학습관 2층 강당 · 문의 031-790-6042",
+      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_sn=67386&s_sbjct_cycl_sn=1",
+      "issue": "110호 (사용자 제공)",
+      "signup": "1.12(화) 23:30까지 평생학습포털 온라인 신청 (선착순)",
+      "signup_end": "2027-01-12"
     },
     {
       "id": "lib-dulib-brick",
@@ -1676,9 +1716,9 @@
       "label": "신년음악회",
       "start": "2027-01-30",
       "end": "2027-01-30",
-      "time": "1.30(토) 17:00 (115분) · R석 7만원·S석 6만원·A석 4만원·B석 3만원 · 초등학생 이상 · 티켓오픈 12.4(금) 14:00",
+      "time": "1.30(토) 17:00 (115분) · R석 7만원·S석 6만원·A석 4만원·B석 3만원 · 초등학생 이상 · 조기예매 1.3(일)까지",
       "place": "하남문화예술회관 대극장(검단홀) · 문의 031-790-7979",
-      "link": "https://www.hnart.or.kr/artcenter/selectBbsNttView.do?key=219&bbsNo=1&nttNo=7198",
+      "link": "https://www.hnart.or.kr/artcenter/selectBbsNttView.do?key=219&bbsNo=1&nttNo=7246",
       "issue": "하남문화재단"
     }
   ]
