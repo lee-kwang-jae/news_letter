@@ -1,0 +1,536 @@
+{
+  "_설명": "우리동네 하남소식 행사일정 달력 데이터. 분류 6가지(행사·공연.전시·강의·교육·접수일정·기타, 이 순서), 색은 categories에서 고정. 교육은 신청이 아직 열려 있는 교육만 넣고 signup(신청 방법)·signup_end(신청 마감일, 있으면)를 적는다. signup_end가 지나면 build_calendar.py가 자동으로 지운다. 접수일정는 교육 외 신청·접수·모집 기간. 한 달치 누적.",
+  "categories": {
+    "행사": "#ffd8a8",
+    "공연.전시": "#d0bfff",
+    "강의": "#a5d8ff",
+    "교육": "#b2f2bb",
+    "접수일정": "#dee2e6",
+    "기타": "#fcc2d7"
+  },
+  "events": [
+    {
+      "id": "lib-dulib-holiday-1225",
+      "category": "기타",
+      "title": "덕풍도서관 성탄절·신정 휴관 (12.25 · 1.1)",
+      "label": "덕풍도서관 휴관",
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "dates": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "time": "12.25(금) · 2027.1.1(금)",
+      "place": "덕풍도서관 (역말로 14)",
+      "link": "https://www.hanamlib.go.kr/dulib/selectBbsNttView.do?key=235&bbsNo=42&nttNo=90234&integrDeptCode=dulib",
+      "issue": "덕풍도서관"
+    },
+    {
+      "id": "lll-asset-school-signup",
+      "category": "접수일정",
+      "title": "하남시평생학습포털 자산관리학교 학습자 모집 (40대 이상 중장년 30명, 선착순)",
+      "label": "자산관리학교 접수",
+      "start": "2026-12-28",
+      "end": "2027-01-12",
+      "time": "12.28(월) 09:00 ~ 1.12(화) 23:30 · 선착순",
+      "place": "하남시평생학습포털 온라인 신청 · 강의장소 하남시평생학습관 2층 강당",
+      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_sn=67386&s_sbjct_cycl_sn=1",
+      "issue": "107호 공공기관 소식지"
+    },
+    {
+      "id": "lib-mslib-bookclub-2027-signup",
+      "category": "접수일정",
+      "title": "2027년 미사도서관 독서동아리 모집 (정회원 5인 이상)",
+      "label": "독서동아리 모집",
+      "start": "2026-12-30",
+      "end": "2027-01-24",
+      "time": "12.30(수) ~ 1.24(일) · 담당자 메일 접수",
+      "place": "하남시 미사도서관 · 031-790-5754",
+      "link": "https://www.hanamlib.go.kr/mslib/selectBbsNttView.do?key=695&bbsNo=106&nttNo=90237&integrDeptCode=mslib",
+      "issue": "109호 공공기관 소식지"
+    },
+    {
+      "id": "uniontower-sunrise-2027",
+      "category": "행사",
+      "title": "2027 신년 해맞이 (하남유니온타워 전망대, 선착순 200명)",
+      "label": "해맞이",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "1.1(금) 06:15 전망대 개방 · 일출 07:46",
+      "place": "하남유니온타워 전망대",
+      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1111137",
+      "issue": "111호 (사용자 제공)"
+    },
+    {
+      "id": "lib-selib-newyear-2027",
+      "category": "행사",
+      "title": "세미도서관 '책으로 시작하는 2027' (책 5권 대출 시 포춘쿠키, 1.2부터 소진 시까지)",
+      "label": "새해 책 이벤트",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "1.2(토)부터 소진 시까지",
+      "place": "하남시 세미도서관",
+      "link": "https://www.hanamlib.go.kr/selib/selectBbsNttView.do?key=457&bbsNo=84&nttNo=90233&integrDeptCode=selib",
+      "issue": "세미도서관"
+    },
+    {
+      "id": "lib-nalib-bookclub-2027-signup",
+      "category": "접수일정",
+      "title": "2027년 나룰도서관 독서동아리 모집 (정회원 5인 이상)",
+      "label": "독서동아리 모집",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "time": "1.4(월) ~ 1.29(금) · 방문 신청 또는 담당자 메일 접수",
+      "place": "나룰도서관 · 문의 031-5182-1047",
+      "link": "https://www.hanamlib.go.kr/nalib/selectBbsNttView.do?key=76&bbsNo=6&nttNo=90235",
+      "issue": "하남시립도서관"
+    },
+    {
+      "id": "lib-englib-motion",
+      "category": "교육",
+      "title": "어린이영어도서관 몸으로 놀며 배우는 영어 (6~7세 유아 10명, 총 8회)",
+      "label": "영어 놀이(유아)",
+      "start": "2027-01-05",
+      "end": "2027-01-29",
+      "weekdays": [
+        "화",
+        "금"
+      ],
+      "time": "매주 화·금 16:00~16:35 · 회차별 모집",
+      "place": "어린이영어도서관 3층 미디어룸 · 홈페이지 신청(추첨)",
+      "link": "https://www.hanamlib.go.kr/englib/selectBbsNttView.do?key=1703&bbsNo=242&nttNo=90224",
+      "issue": "하남시립도서관",
+      "signup": "12.21~12.23 홈페이지 신청(추첨)"
+    },
+    {
+      "id": "wilib-jan-winter-reading-23",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북(Book)치고 보드게임하고! 에코(Eco) 탐험대!' (예비초 2~3학년, 4회)",
+      "label": "겨울 독서교실(2~3학년)",
+      "start": "2027-01-06",
+      "end": "2027-01-27",
+      "dates": [
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27"
+      ],
+      "time": "매주 수 09:30~11:00 · 16명 · 재료비 10,000원",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "lib-wilib-eco-wed",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북치고 보드게임하고! 에코 탐험대' (예비초 2~3학년 16명, 4회, 재료비 1만 원)",
+      "label": "에코 탐험대(수)",
+      "start": "2027-01-06",
+      "end": "2027-01-27",
+      "weekdays": [
+        "수"
+      ],
+      "time": "매주 수 09:30~11:00",
+      "place": "위례도서관 3층 위례홀 · 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193",
+      "issue": "하남시립도서관",
+      "signup": "12.16(수) 10시부터 홈페이지 접수"
+    },
+    {
+      "id": "brs-0107-connect",
+      "category": "교육",
+      "title": "배민라이더스쿨 [이론+실습] 배민커넥트 A to Z",
+      "label": "배민커넥트 A to Z",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "13:30 ~ 17:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-07"
+    },
+    {
+      "id": "brs-0107-ebike",
+      "category": "교육",
+      "title": "배민라이더스쿨 [이론+실습] 전기자전거 배달입문 교육",
+      "label": "전기자전거 입문",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "13:30 ~ 17:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-07"
+    },
+    {
+      "id": "lib-dilib-ai-music",
+      "category": "교육",
+      "title": "디지털도서관 AI로 만드는 나의 음악일기 (초등 3~5학년 10명, 총 3회)",
+      "label": "AI 음악일기",
+      "start": "2027-01-07",
+      "end": "2027-01-21",
+      "weekdays": [
+        "목"
+      ],
+      "time": "매주 목 10:00~11:30",
+      "place": "디지털도서관 2층 프로젝트랩실 · 031-790-5249",
+      "link": "https://www.hanamlib.go.kr/dilib/selectBbsNttView.do?key=557&bbsNo=65&nttNo=90221",
+      "issue": "하남시립도서관",
+      "signup": "12.28(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "wilib-jan-winter-reading-45",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북(Book)치고 보드게임하고! 에코(Eco) 탐험대!' (예비초 4~5학년, 4회)",
+      "label": "겨울 독서교실(4~5학년)",
+      "start": "2027-01-08",
+      "end": "2027-01-29",
+      "dates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22",
+        "2027-01-29"
+      ],
+      "time": "매주 금 10:30~12:00 · 16명 · 재료비 10,000원",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "lib-wilib-eco-fri",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북치고 보드게임하고! 에코 탐험대' (예비초 4~5학년 16명, 4회, 재료비 1만 원)",
+      "label": "에코 탐험대(금)",
+      "start": "2027-01-08",
+      "end": "2027-01-29",
+      "weekdays": [
+        "금"
+      ],
+      "time": "매주 금 10:30~12:00",
+      "place": "위례도서관 3층 위례홀 · 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193",
+      "issue": "하남시립도서관",
+      "signup": "12.16(수) 10시부터 홈페이지 접수"
+    },
+    {
+      "id": "lib-nalib-film-2027-01",
+      "category": "행사",
+      "title": "나룰도서관 1월 토요일 영화상영 (1.9 트랜스포머 원 · 1.16 찰리와 초콜릿 공장 · 1.23 번개맨: 더 비기닝 · 1.30 박물관이 살아있다!)",
+      "label": "나룰도서관 영화상영",
+      "start": "2027-01-09",
+      "end": "2027-01-30",
+      "dates": [
+        "2027-01-09",
+        "2027-01-16",
+        "2027-01-23",
+        "2027-01-30"
+      ],
+      "time": "토 15:00 · 선착순 입장",
+      "place": "나룰도서관 도서관극장 B1층",
+      "link": "https://www.hanamlib.go.kr/nalib/selectBbsNttView.do?key=76&bbsNo=6&nttNo=90245",
+      "issue": "하남시립도서관"
+    },
+    {
+      "id": "wilib-jan-hanshin-ai-coding",
+      "category": "교육",
+      "title": "위례도서관 2027 한신대학교 디지털 새싹 'AI 과학코딩 — 호기심 많은 과학자의 바이브 여행' (예비초6~중학생, 2회)",
+      "label": "AI 과학코딩(한신대)",
+      "start": "2027-01-11",
+      "end": "2027-01-18",
+      "dates": [
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "time": "1.11(월)·1.18(월) 09:30~12:00 · 20명",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "lib-wilib-hanshin-ai",
+      "category": "교육",
+      "title": "위례도서관 한신대학교 디지털 새싹 'AI 과학코딩' 호기심 많은 과학자의 바이브 여행 (예비초 6학년~중학생 20명, 2회)",
+      "label": "AI 과학코딩",
+      "start": "2027-01-11",
+      "end": "2027-01-18",
+      "dates": [
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "time": "월 09:30~12:00",
+      "place": "위례도서관 3층 위례홀 · 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193",
+      "issue": "하남시립도서관",
+      "signup": "12.16(수) 10시부터 홈페이지 접수"
+    },
+    {
+      "id": "wilib-jan-inha-ai-data",
+      "category": "교육",
+      "title": "위례도서관 2027 인하대학교 디지털 새싹 'AI 데이터 분석관 — 센서 데이터로 발견하는 과학 법칙' (예비초5~6학년, 2회)",
+      "label": "AI 데이터 분석관(인하대)",
+      "start": "2027-01-12",
+      "end": "2027-01-19",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19"
+      ],
+      "time": "1.12(화)·1.19(화) 09:30~12:00 · 20명",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "lib-wilib-inha-data",
+      "category": "교육",
+      "title": "위례도서관 인하대학교 디지털 새싹 'AI 데이터 분석' 센서 데이터로 발견하는 과학 법칙 (예비초 5~6학년 20명, 2회)",
+      "label": "AI 데이터 분석",
+      "start": "2027-01-12",
+      "end": "2027-01-19",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19"
+      ],
+      "time": "화 09:30~12:00",
+      "place": "위례도서관 3층 위례홀 · 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193",
+      "issue": "하남시립도서관",
+      "signup": "12.16(수) 10시부터 홈페이지 접수"
+    },
+    {
+      "id": "lll-asset-school-2027",
+      "category": "교육",
+      "title": "자산관리학교 (은퇴금융 심화교육, 40대 이상 30명, 무료)",
+      "label": "자산관리학교",
+      "start": "2027-01-13",
+      "end": "2027-02-24",
+      "dates": [
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-10",
+        "2027-02-17",
+        "2027-02-24"
+      ],
+      "time": "매주 수 10:00~12:00 (6회)",
+      "place": "하남시평생학습관 2층 강당 · 문의 031-790-6042",
+      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_sn=67386&s_sbjct_cycl_sn=1",
+      "issue": "110호 (사용자 제공)",
+      "signup": "1.12(화) 23:30까지 평생학습포털 온라인 신청 (선착순)",
+      "signup_end": "2027-01-12"
+    },
+    {
+      "id": "lib-dulib-brick",
+      "category": "교육",
+      "title": "덕풍도서관 겨울독서교실 '그림책 속 브릭 극장' (예비초 1~2학년, 4회차)",
+      "label": "브릭 극장",
+      "start": "2027-01-18",
+      "end": "2027-01-21",
+      "dates": [
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21"
+      ],
+      "time": "월~목 10:00~11:30",
+      "place": "덕풍도서관 · 031-790-5612",
+      "link": "https://www.hanamlib.go.kr/dulib/selectBbsNttView.do?key=235&bbsNo=42&nttNo=90192",
+      "issue": "하남시립도서관",
+      "signup": "12.21(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "brs-0119-slip",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 슬립사고 예방교육 (오토바이 1년 이상 경력)",
+      "label": "슬립사고 예방",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "09:30 ~ 13:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-19"
+    },
+    {
+      "id": "lib-nalib-econ-winter",
+      "category": "교육",
+      "title": "나룰도서관 2027 겨울방학 독서교실 '경제문해력' (세상 속 경제이야기 · 신나는 경제탐험, 각 4회)",
+      "label": "경제문해력 독서교실",
+      "start": "2027-01-19",
+      "end": "2027-01-22",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "time": "화~금 10:00~11:30(예비초 5~6학년 15명) · 13:00~14:30(예비초 3~4학년 15명)",
+      "place": "나룰도서관 1층 문화교실 · 031-790-6887",
+      "link": "https://www.hanamlib.go.kr/nalib/selectBbsNttView.do?key=76&bbsNo=6&nttNo=90185",
+      "issue": "하남시립도서관",
+      "signup": "12.28(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "lib-gamlib-korean",
+      "category": "교육",
+      "title": "감일도서관 2027 겨울독서교실 '국어가 필요해! 국어 잘하는 어린이 만들기' (예비초 4~5학년 15명, 재료비 없음)",
+      "label": "국어 독서교실",
+      "start": "2027-01-19",
+      "end": "2027-01-22",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "time": "화~금 10:00~11:30",
+      "place": "감일도서관 3층 문화교실 · 031-5182-1027",
+      "link": "https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&bbsNo=230&nttNo=90191",
+      "issue": "하남시립도서관",
+      "signup": "12.21(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "brs-0120-road",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 노면제어와 시선판단 (오토바이 5년 이상 경력)",
+      "label": "노면제어·시선",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-20"
+    },
+    {
+      "id": "lib-englib-lifetheater",
+      "category": "교육",
+      "title": "어린이영어도서관 내가 주인공! 생활영어 극장 (예비초 4~6학년 12명, 총 4회)",
+      "label": "생활영어 극장",
+      "start": "2027-01-20",
+      "end": "2027-01-28",
+      "weekdays": [
+        "수",
+        "목"
+      ],
+      "time": "매주 수·목 14:00~14:40 · 회차별 모집",
+      "place": "어린이영어도서관 3층 로비 · 홈페이지 신청(추첨)",
+      "link": "https://www.hanamlib.go.kr/englib/selectBbsNttView.do?key=1703&bbsNo=242&nttNo=90224",
+      "issue": "하남시립도서관",
+      "signup": "12.21~12.23 홈페이지 신청(추첨)"
+    },
+    {
+      "id": "brs-0121-moto1",
+      "category": "교육",
+      "title": "배민라이더스쿨 [국토부 지정 실습교육] 오토바이 배달입문 I (무료)",
+      "label": "오토바이 입문 I",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-21"
+    },
+    {
+      "id": "brs-0121-brake",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 브레이크 A to Z (오토바이 1년 이상 경력)",
+      "label": "브레이크 A to Z",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "09:30 ~ 13:00 (3.5시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-21"
+    },
+    {
+      "id": "lib-dulib-musicfairy",
+      "category": "교육",
+      "title": "덕풍도서관 겨울독서교실 '클래식과 AI로 만드는 움직이는 음악 동화' (예비초 3~5학년, 4회차)",
+      "label": "음악 동화 AI",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "dates": [
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28"
+      ],
+      "time": "월~목 10:00~11:30",
+      "place": "덕풍도서관 · 031-790-5612",
+      "link": "https://www.hanamlib.go.kr/dulib/selectBbsNttView.do?key=235&bbsNo=42&nttNo=90192",
+      "issue": "하남시립도서관",
+      "signup": "12.21(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "lib-gamlib-picturebook",
+      "category": "교육",
+      "title": "감일도서관 2027 겨울독서교실 '문해력 UP고 가는 그림책 읽기' (예비초 2~3학년 15명, 재료비 6,000원)",
+      "label": "그림책 독서교실",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "dates": [
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29"
+      ],
+      "time": "화~금 13:30~15:00",
+      "place": "감일도서관 3층 문화교실 · 031-5182-1027",
+      "link": "https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&bbsNo=230&nttNo=90191",
+      "issue": "하남시립도서관",
+      "signup": "12.21(월) 10시부터 홈페이지 선착순"
+    },
+    {
+      "id": "brs-0127-season",
+      "category": "교육",
+      "title": "배민라이더스쿨 [실습] 시즌별 라이딩 정복 (오토바이 5년 이상 경력)",
+      "label": "시즌별 라이딩",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-27"
+    },
+    {
+      "id": "brs-0128-moto2",
+      "category": "교육",
+      "title": "배민라이더스쿨 [국토부 지정 실습교육] 오토바이 배달입문 II 상생 (무료)",
+      "label": "오토바이 입문 II",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "time": "09:30 ~ 17:00 (7시간)",
+      "place": "하남 배민라이더스쿨",
+      "link": "https://whattime.co.kr/event/brs",
+      "issue": "배민라이더스쿨 교육신청",
+      "signup": "배민라이더스쿨 예약 페이지에서 예약 (whattime.co.kr/event/brs)",
+      "signup_end": "2027-01-28"
+    },
+    {
+      "id": "kbs-newyear-concert-2027",
+      "category": "공연.전시",
+      "title": "KBS교향악단과 함께하는 〈2027 신년음악회〉",
+      "label": "신년음악회",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "1.30(토) 17:00 (115분) · R석 7만원·S석 6만원·A석 4만원·B석 3만원 · 초등학생 이상 · 조기예매 1.3(일)까지",
+      "place": "하남문화예술회관 대극장(검단홀) · 문의 031-790-7979",
+      "link": "https://www.hnart.or.kr/artcenter/selectBbsNttView.do?key=219&bbsNo=1&nttNo=7246",
+      "issue": "하남문화재단"
+    }
+  ]
+}
